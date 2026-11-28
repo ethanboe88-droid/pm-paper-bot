@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-11-28 21:19 UTC
+# Prediction Market Paper Bot — 2026-11-28 22:10 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$+11.37** (ROI +3.9% on $291 risked)
-- Settled: 14 (won 6, 43%) | Open: 10 | Cash: $99,803.61 of $100,000
-- Kalshi fees paid: $22.38 (included in all P&L above)
+- Settled: 14 (won 6, 43%) | Open: 11 | Cash: $99,782.70 of $100,000
+- Kalshi fees paid: $23.49 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -17,8 +17,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-52.76** (ROI -9.4% on $564 risked)
-- Settled: 29 (won 25, 86%) | Open: 31 | Cash: $99,341.57 of $100,000
-- Kalshi fees paid: $5.00 (included in all P&L above)
+- Settled: 29 (won 25, 86%) | Open: 32 | Cash: $99,321.80 of $100,000
+- Kalshi fees paid: $5.09 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -42,12 +42,14 @@ Brier score (lower = better), 44 resolved predictions:
 | 60–80% | 5 | 60% |
 | 80–100% | 6 | 100% |
 
-Total AI predictions logged: 85
+Total AI predictions logged: 91
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-28 | flb | BMW Australian PGA Championship: Kiradech Aphibarnrat w | NO | 0.94 | - | 0.06 | open | - |
+| 2026-11-28 | ai | Lucas Andrade Da Silva wins | YES | 0.20 | 0.42 | 0.19 | open | - |
 | 2026-11-28 | flb | Nelson Hysa wins | NO | 0.88 | - | 0.12 | open | - |
 | 2026-11-28 | flb | Semen Pankin wins | NO | 0.90 | - | 0.10 | won | 2.06 |
 | 2026-11-28 | flb | BMW Australian PGA Championship: Tom McKibbin wins | NO | 0.89 | - | 0.12 | open | - |
@@ -66,5 +68,3 @@ Total AI predictions logged: 85
 | 2026-11-26 | flb | BMW Australian PGA Championship: Haydn Barron wins | NO | 0.94 | - | 0.06 | open | - |
 | 2026-11-26 | flb | Diego Duran wins | NO | 0.90 | - | 0.10 | won | 2.06 |
 | 2026-11-26 | flb | BMW Australian PGA Championship: Nicolai Hojgaard wins | NO | 0.97 | - | 0.04 | open | - |
-| 2026-11-25 | flb | BMW Australian PGA Championship: Elvis Smylie wins | NO | 0.97 | - | 0.04 | open | - |
-| 2026-11-25 | ai | What will Jensen Huang say during NVIDIA GTC Washington | YES | 0.55 | 0.82 | 0.54 | open | - |
