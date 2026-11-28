@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-11-28 13:34 UTC
+# Prediction Market Paper Bot — 2026-11-28 21:19 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -16,13 +16,13 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-54.82** (ROI -10.1% on $544 risked)
-- Settled: 28 (won 24, 86%) | Open: 31 | Cash: $99,339.10 of $100,000
-- Kalshi fees paid: $4.83 (included in all P&L above)
+- Realized P&L: **$-52.76** (ROI -9.4% on $564 risked)
+- Settled: 29 (won 25, 86%) | Open: 31 | Cash: $99,341.57 of $100,000
+- Kalshi fees paid: $5.00 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 28 | 86% | 95% | -10.1% |
+| 85–100c | 29 | 86% | 95% | -9.4% |
 
 ## Is the AI smarter than the market?
 
@@ -48,7 +48,8 @@ Total AI predictions logged: 85
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-28 | flb | Semen Pankin wins | NO | 0.90 | - | 0.10 | open | - |
+| 2026-11-28 | flb | Nelson Hysa wins | NO | 0.88 | - | 0.12 | open | - |
+| 2026-11-28 | flb | Semen Pankin wins | NO | 0.90 | - | 0.10 | won | 2.06 |
 | 2026-11-28 | flb | BMW Australian PGA Championship: Tom McKibbin wins | NO | 0.89 | - | 0.12 | open | - |
 | 2026-11-27 | flb | Rivoli / Souza wins | NO | 0.94 | - | 0.07 | won | 1.17 |
 | 2026-11-27 | ai | Will 3 mg THC beverages be federally legal to sell on D | NO | 0.33 | 0.40 | 0.68 | open | - |
@@ -67,4 +68,3 @@ Total AI predictions logged: 85
 | 2026-11-26 | flb | BMW Australian PGA Championship: Nicolai Hojgaard wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-11-25 | flb | BMW Australian PGA Championship: Elvis Smylie wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-11-25 | ai | What will Jensen Huang say during NVIDIA GTC Washington | YES | 0.55 | 0.82 | 0.54 | open | - |
-| 2026-11-25 | ai | Jason Kubler wins | NO | 0.39 | 0.33 | 0.61 | won | 30.26 |
