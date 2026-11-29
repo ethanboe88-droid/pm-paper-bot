@@ -1,46 +1,46 @@
-# Prediction Market Paper Bot — 2026-11-28 22:10 UTC
+# Prediction Market Paper Bot — 2026-11-29 02:37 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$+11.37** (ROI +3.9% on $291 risked)
-- Settled: 14 (won 6, 43%) | Open: 11 | Cash: $99,782.70 of $100,000
+- Realized P&L: **$-9.54** (ROI -3.1% on $312 risked)
+- Settled: 15 (won 6, 40%) | Open: 10 | Cash: $99,782.70 of $100,000
 - Kalshi fees paid: $23.49 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 3 | 0% | 14% | -100.0% |
-| 15–40c | 6 | 50% | 33% | +45.8% |
+| 15–40c | 7 | 43% | 30% | +24.9% |
 | 40–60c | 5 | 60% | 49% | +17.1% |
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-52.76** (ROI -9.4% on $564 risked)
-- Settled: 29 (won 25, 86%) | Open: 32 | Cash: $99,321.80 of $100,000
+- Realized P&L: **$-50.29** (ROI -8.6% on $583 risked)
+- Settled: 30 (won 26, 87%) | Open: 31 | Cash: $99,343.80 of $100,000
 - Kalshi fees paid: $5.09 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 29 | 86% | 95% | -9.4% |
+| 85–100c | 30 | 87% | 95% | -8.6% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 44 resolved predictions:
+Brier score (lower = better), 48 resolved predictions:
 
-- AI: **0.1906**
-- Market: **0.1755**
+- AI: **0.1816**
+- Market: **0.1646**
 - Market is beating the AI so far (too few results to mean anything yet — need ~100+)
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 14 | 29% |
+| 0–20% | 15 | 27% |
 | 20–40% | 8 | 12% |
-| 40–60% | 11 | 64% |
-| 60–80% | 5 | 60% |
-| 80–100% | 6 | 100% |
+| 40–60% | 12 | 58% |
+| 60–80% | 6 | 67% |
+| 80–100% | 7 | 100% |
 
 Total AI predictions logged: 91
 
@@ -49,8 +49,8 @@ Total AI predictions logged: 91
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-28 | flb | BMW Australian PGA Championship: Kiradech Aphibarnrat w | NO | 0.94 | - | 0.06 | open | - |
-| 2026-11-28 | ai | Lucas Andrade Da Silva wins | YES | 0.20 | 0.42 | 0.19 | open | - |
-| 2026-11-28 | flb | Nelson Hysa wins | NO | 0.88 | - | 0.12 | open | - |
+| 2026-11-28 | ai | Lucas Andrade Da Silva wins | YES | 0.20 | 0.42 | 0.19 | lost | -20.91 |
+| 2026-11-28 | flb | Nelson Hysa wins | NO | 0.88 | - | 0.12 | won | 2.47 |
 | 2026-11-28 | flb | Semen Pankin wins | NO | 0.90 | - | 0.10 | won | 2.06 |
 | 2026-11-28 | flb | BMW Australian PGA Championship: Tom McKibbin wins | NO | 0.89 | - | 0.12 | open | - |
 | 2026-11-27 | flb | Rivoli / Souza wins | NO | 0.94 | - | 0.07 | won | 1.17 |
