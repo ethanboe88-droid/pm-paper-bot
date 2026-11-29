@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-11-29 10:59 UTC
+# Prediction Market Paper Bot — 2026-11-29 19:32 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -16,28 +16,28 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-37.93** (ROI -4.6% on $818 risked)
-- Settled: 42 (won 38, 90%) | Open: 20 | Cash: $99,571.27 of $100,000
-- Kalshi fees paid: $5.26 (included in all P&L above)
+- Realized P&L: **$-35.46** (ROI -4.2% on $837 risked)
+- Settled: 43 (won 39, 91%) | Open: 20 | Cash: $99,573.29 of $100,000
+- Kalshi fees paid: $5.46 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 42 | 90% | 95% | -4.6% |
+| 85–100c | 43 | 91% | 95% | -4.2% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 55 resolved predictions:
+Brier score (lower = better), 57 resolved predictions:
 
-- AI: **0.1648**
-- Market: **0.1496**
+- AI: **0.1660**
+- Market: **0.1494**
 - Market is beating the AI so far (too few results to mean anything yet — need ~100+)
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 21 | 19% |
-| 20–40% | 8 | 12% |
+| 0–20% | 22 | 18% |
+| 20–40% | 9 | 22% |
 | 40–60% | 13 | 62% |
 | 60–80% | 6 | 67% |
 | 80–100% | 7 | 100% |
@@ -48,7 +48,8 @@ Total AI predictions logged: 91
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | flb | Denys Klok wins | NO | 0.88 | - | 0.12 | open | - |
+| 2026-11-29 | flb | Bruno Oliveira (b. 2002) wins | NO | 0.86 | - | 0.14 | open | - |
+| 2026-11-29 | flb | Denys Klok wins | NO | 0.88 | - | 0.12 | won | 2.47 |
 | 2026-11-28 | flb | BMW Australian PGA Championship: Kiradech Aphibarnrat w | NO | 0.94 | - | 0.06 | won | 1.23 |
 | 2026-11-28 | ai | Lucas Andrade Da Silva wins | YES | 0.20 | 0.42 | 0.19 | lost | -20.91 |
 | 2026-11-28 | flb | Nelson Hysa wins | NO | 0.88 | - | 0.12 | won | 2.47 |
@@ -67,4 +68,3 @@ Total AI predictions logged: 91
 | 2026-11-26 | ai | Real Madrid wins | NO | 0.63 | 0.27 | 0.38 | open | - |
 | 2026-11-26 | ai | Nadia Podoroska wins | YES | 0.34 | 0.45 | 0.34 | lost | -20.64 |
 | 2026-11-26 | flb | BMW Australian PGA Championship: Haydn Barron wins | NO | 0.94 | - | 0.06 | won | 1.23 |
-| 2026-11-26 | flb | Diego Duran wins | NO | 0.90 | - | 0.10 | won | 2.06 |
