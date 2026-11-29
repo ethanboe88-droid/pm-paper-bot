@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-11-29 19:32 UTC
+# Prediction Market Paper Bot — 2026-11-29 22:10 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-9.54** (ROI -3.1% on $312 risked)
-- Settled: 15 (won 6, 40%) | Open: 10 | Cash: $99,782.70 of $100,000
-- Kalshi fees paid: $23.49 (included in all P&L above)
+- Settled: 15 (won 6, 40%) | Open: 11 | Cash: $99,761.90 of $100,000
+- Kalshi fees paid: $24.45 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -16,13 +16,13 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-35.46** (ROI -4.2% on $837 risked)
-- Settled: 43 (won 39, 91%) | Open: 20 | Cash: $99,573.29 of $100,000
-- Kalshi fees paid: $5.46 (included in all P&L above)
+- Realized P&L: **$-32.44** (ROI -3.8% on $857 risked)
+- Settled: 44 (won 40, 91%) | Open: 20 | Cash: $99,576.66 of $100,000
+- Kalshi fees paid: $5.56 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 43 | 91% | 95% | -4.2% |
+| 85–100c | 44 | 91% | 94% | -3.8% |
 
 ## Is the AI smarter than the market?
 
@@ -42,13 +42,15 @@ Brier score (lower = better), 57 resolved predictions:
 | 60–80% | 6 | 67% |
 | 80–100% | 7 | 100% |
 
-Total AI predictions logged: 91
+Total AI predictions logged: 94
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | flb | Bruno Oliveira (b. 2002) wins | NO | 0.86 | - | 0.14 | open | - |
+| 2026-11-29 | flb | What will Jensen Huang say during NVIDIA GTC Washington | NO | 0.93 | - | 0.07 | open | - |
+| 2026-11-29 | ai | Ignacio Monzon wins | NO | 0.31 | 0.35 | 0.69 | open | - |
+| 2026-11-29 | flb | Bruno Oliveira (b. 2002) wins | NO | 0.86 | - | 0.14 | won | 3.02 |
 | 2026-11-29 | flb | Denys Klok wins | NO | 0.88 | - | 0.12 | won | 2.47 |
 | 2026-11-28 | flb | BMW Australian PGA Championship: Kiradech Aphibarnrat w | NO | 0.94 | - | 0.06 | won | 1.23 |
 | 2026-11-28 | ai | Lucas Andrade Da Silva wins | YES | 0.20 | 0.42 | 0.19 | lost | -20.91 |
@@ -66,5 +68,3 @@ Total AI predictions logged: 91
 | 2026-11-27 | flb | Aoi Ito wins | NO | 0.91 | - | 0.10 | won | 1.76 |
 | 2026-11-26 | flb | BMW Australian PGA Championship: Kazuma Kobori wins | NO | 0.94 | - | 0.06 | won | 1.08 |
 | 2026-11-26 | ai | Real Madrid wins | NO | 0.63 | 0.27 | 0.38 | open | - |
-| 2026-11-26 | ai | Nadia Podoroska wins | YES | 0.34 | 0.45 | 0.34 | lost | -20.64 |
-| 2026-11-26 | flb | BMW Australian PGA Championship: Haydn Barron wins | NO | 0.94 | - | 0.06 | won | 1.23 |
