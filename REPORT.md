@@ -1,17 +1,17 @@
-# Prediction Market Paper Bot — 2026-11-29 22:10 UTC
+# Prediction Market Paper Bot — 2026-11-30 01:37 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-9.54** (ROI -3.1% on $312 risked)
-- Settled: 15 (won 6, 40%) | Open: 11 | Cash: $99,761.90 of $100,000
+- Realized P&L: **$-30.34** (ROI -9.1% on $332 risked)
+- Settled: 16 (won 6, 38%) | Open: 10 | Cash: $99,761.90 of $100,000
 - Kalshi fees paid: $24.45 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 3 | 0% | 14% | -100.0% |
-| 15–40c | 7 | 43% | 30% | +24.9% |
+| 15–40c | 8 | 38% | 30% | +9.3% |
 | 40–60c | 5 | 60% | 49% | +17.1% |
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
@@ -26,10 +26,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 57 resolved predictions:
+Brier score (lower = better), 59 resolved predictions:
 
-- AI: **0.1660**
-- Market: **0.1494**
+- AI: **0.1682**
+- Market: **0.1468**
 - Market is beating the AI so far (too few results to mean anything yet — need ~100+)
 
 ### AI calibration
@@ -37,7 +37,7 @@ Brier score (lower = better), 57 resolved predictions:
 | AI said | Count | Actually YES |
 |---|---|---|
 | 0–20% | 22 | 18% |
-| 20–40% | 9 | 22% |
+| 20–40% | 11 | 27% |
 | 40–60% | 13 | 62% |
 | 60–80% | 6 | 67% |
 | 80–100% | 7 | 100% |
@@ -49,7 +49,7 @@ Total AI predictions logged: 94
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-29 | flb | What will Jensen Huang say during NVIDIA GTC Washington | NO | 0.93 | - | 0.07 | open | - |
-| 2026-11-29 | ai | Ignacio Monzon wins | NO | 0.31 | 0.35 | 0.69 | open | - |
+| 2026-11-29 | ai | Ignacio Monzon wins | NO | 0.31 | 0.35 | 0.69 | lost | -20.8 |
 | 2026-11-29 | flb | Bruno Oliveira (b. 2002) wins | NO | 0.86 | - | 0.14 | won | 3.02 |
 | 2026-11-29 | flb | Denys Klok wins | NO | 0.88 | - | 0.12 | won | 2.47 |
 | 2026-11-28 | flb | BMW Australian PGA Championship: Kiradech Aphibarnrat w | NO | 0.94 | - | 0.06 | won | 1.23 |
