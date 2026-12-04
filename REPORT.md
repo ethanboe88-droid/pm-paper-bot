@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-04 10:25 UTC
+# Prediction Market Paper Bot — 2026-12-04 19:26 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -18,27 +18,27 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-26.03** (ROI -2.1% on $1,229 risked)
-- Settled: 63 (won 58, 92%) | Open: 10 | Cash: $99,778.36 of $100,000
-- Kalshi fees paid: $6.48 (included in all P&L above)
+- Realized P&L: **$-24.27** (ROI -1.9% on $1,248 risked)
+- Settled: 64 (won 59, 92%) | Open: 10 | Cash: $99,779.83 of $100,000
+- Kalshi fees paid: $6.65 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 63 | 92% | 94% | -2.1% |
+| 85–100c | 64 | 92% | 94% | -1.9% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 124 resolved predictions:
+Brier score (lower = better), 125 resolved predictions:
 
-- AI: **0.1728**
-- Market: **0.1512**
+- AI: **0.1716**
+- Market: **0.1501**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 37 | 14% |
+| 0–20% | 38 | 13% |
 | 20–40% | 35 | 23% |
 | 40–60% | 29 | 48% |
 | 60–80% | 13 | 54% |
@@ -50,6 +50,7 @@ Total AI predictions logged: 168
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | flb | Franco Agamenone wins | NO | 0.88 | - | 0.12 | open | - |
 | 2026-12-04 | flb | Hero World Challenge: Sam Burns wins | NO | 0.91 | - | 0.09 | open | - |
 | 2026-12-03 | flb | Gaia Maduzzi wins | NO | 0.90 | - | 0.10 | won | 2.06 |
 | 2026-12-03 | flb | Hero World Challenge: J.J. Spaun wins | NO | 0.97 | - | 0.03 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 168
 | 2026-12-02 | ai | Jessika Ponchet wins | NO | 0.45 | 0.40 | 0.56 | won | 23.43 |
 | 2026-12-02 | ai | Alvaro Peiro Serrano wins | NO | 0.80 | 0.04 | 0.20 | won | 4.53 |
 | 2026-12-02 | ai | Romain Faucon wins | NO | 0.58 | 0.07 | 0.42 | won | 13.7 |
-| 2026-12-02 | ai | Petr Brunclik wins | YES | 0.30 | 0.70 | 0.29 | lost | -20.78 |
