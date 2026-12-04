@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-03 19:58 UTC
+# Prediction Market Paper Bot — 2026-12-04 10:25 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -18,29 +18,29 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-28.09** (ROI -2.3% on $1,209 risked)
-- Settled: 62 (won 57, 92%) | Open: 10 | Cash: $99,775.60 of $100,000
-- Kalshi fees paid: $6.35 (included in all P&L above)
+- Realized P&L: **$-26.03** (ROI -2.1% on $1,229 risked)
+- Settled: 63 (won 58, 92%) | Open: 10 | Cash: $99,778.36 of $100,000
+- Kalshi fees paid: $6.48 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 62 | 92% | 94% | -2.3% |
+| 85–100c | 63 | 92% | 94% | -2.1% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 119 resolved predictions:
+Brier score (lower = better), 124 resolved predictions:
 
-- AI: **0.1756**
-- Market: **0.1531**
+- AI: **0.1728**
+- Market: **0.1512**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 34 | 15% |
-| 20–40% | 34 | 24% |
-| 40–60% | 28 | 46% |
+| 0–20% | 37 | 14% |
+| 20–40% | 35 | 23% |
+| 40–60% | 29 | 48% |
 | 60–80% | 13 | 54% |
 | 80–100% | 10 | 90% |
 
@@ -50,7 +50,8 @@ Total AI predictions logged: 168
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | flb | Gaia Maduzzi wins | NO | 0.90 | - | 0.10 | open | - |
+| 2026-12-04 | flb | Hero World Challenge: Sam Burns wins | NO | 0.91 | - | 0.09 | open | - |
+| 2026-12-03 | flb | Gaia Maduzzi wins | NO | 0.90 | - | 0.10 | won | 2.06 |
 | 2026-12-03 | flb | Hero World Challenge: J.J. Spaun wins | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-03 | ai | Komano / Villet wins | NO | 0.28 | 0.37 | 0.73 | won | 50.11 |
 | 2026-12-03 | ai | Ivan Dreycopp wins | NO | 0.58 | 0.32 | 0.43 | won | 13.7 |
@@ -69,4 +70,3 @@ Total AI predictions logged: 168
 | 2026-12-02 | ai | Alvaro Peiro Serrano wins | NO | 0.80 | 0.04 | 0.20 | won | 4.53 |
 | 2026-12-02 | ai | Romain Faucon wins | NO | 0.58 | 0.07 | 0.42 | won | 13.7 |
 | 2026-12-02 | ai | Petr Brunclik wins | YES | 0.30 | 0.70 | 0.29 | lost | -20.78 |
-| 2026-12-02 | ai | Mitchell Sheldon wins | YES | 0.17 | 0.30 | 0.16 | lost | -21.05 |
