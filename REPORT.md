@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-05 19:29 UTC
+# Prediction Market Paper Bot — 2026-12-05 22:22 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-20.90** (ROI -1.8% on $1,162 risked)
-- Settled: 56 (won 23, 41%) | Open: 12 | Cash: $99,730.32 of $100,000
-- Kalshi fees paid: $62.81 (included in all P&L above)
+- Settled: 56 (won 23, 41%) | Open: 14 | Cash: $99,688.59 of $100,000
+- Kalshi fees paid: $64.73 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-40.75** (ROI -3.1% on $1,307 risked)
-- Settled: 67 (won 61, 91%) | Open: 11 | Cash: $99,743.67 of $100,000
-- Kalshi fees paid: $7.08 (included in all P&L above)
+- Settled: 67 (won 61, 91%) | Open: 12 | Cash: $99,723.93 of $100,000
+- Kalshi fees paid: $7.24 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -28,28 +28,31 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 131 resolved predictions:
+Brier score (lower = better), 132 resolved predictions:
 
-- AI: **0.1749**
-- Market: **0.1469**
+- AI: **0.1738**
+- Market: **0.1459**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 40 | 12% |
+| 0–20% | 41 | 12% |
 | 20–40% | 37 | 24% |
 | 40–60% | 30 | 50% |
 | 60–80% | 14 | 50% |
 | 80–100% | 10 | 90% |
 
-Total AI predictions logged: 181
+Total AI predictions logged: 195
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-05 | flb | Hero World Challenge: Cameron Young wins | NO | 0.89 | - | 0.12 | open | - |
+| 2026-12-05 | ai | Will Xander Schauffele beat Scottie Scheffler in the 3r | NO | 0.51 | 0.04 | 0.50 | open | - |
+| 2026-12-05 | ai | Felipe Meligeni Alves wins | YES | 0.12 | 0.27 | 0.12 | open | - |
 | 2026-12-05 | flb | Hero World Challenge: Xander Schauffele wins | NO | 0.92 | - | 0.10 | open | - |
 | 2026-12-05 | flb | Lui Maxted wins | NO | 0.87 | - | 0.14 | lost | -19.32 |
 | 2026-12-05 | flb | Hero World Challenge: Matt Fitzpatrick wins | NO | 0.95 | - | 0.05 | open | - |
@@ -67,6 +70,3 @@ Total AI predictions logged: 181
 | 2026-12-03 | ai | Ivan Dreycopp wins | NO | 0.58 | 0.32 | 0.43 | won | 13.7 |
 | 2026-12-03 | ai | Mathys Domenc wins | YES | 0.36 | 0.56 | 0.35 | won | 34.31 |
 | 2026-12-03 | ai | Barbara Gatica wins | YES | 0.61 | 0.72 | 0.60 | won | 11.94 |
-| 2026-12-03 | ai | Isabella Barrera Aguirre wins | NO | 0.37 | 0.40 | 0.64 | lost | -20.87 |
-| 2026-12-03 | ai | Miriana Tona wins | YES | 0.20 | 0.40 | 0.20 | lost | -20.91 |
-| 2026-12-03 | ai | Tristan McCormick wins | NO | 0.15 | 0.57 | 0.85 | lost | -21.14 |
