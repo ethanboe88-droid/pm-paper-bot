@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-05 02:03 UTC
+# Prediction Market Paper Bot — 2026-12-05 11:09 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-21.80** (ROI -1.7% on $1,268 risked)
-- Settled: 65 (won 60, 92%) | Open: 11 | Cash: $99,762.37 of $100,000
-- Kalshi fees paid: $6.78 (included in all P&L above)
+- Settled: 65 (won 60, 92%) | Open: 12 | Cash: $99,743.05 of $100,000
+- Kalshi fees paid: $6.96 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 181
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-05 | flb | Lui Maxted wins | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-05 | flb | Hero World Challenge: Matt Fitzpatrick wins | NO | 0.95 | - | 0.05 | open | - |
 | 2026-12-04 | flb | Hero World Challenge: Si Woo Kim wins | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-04 | ai | Rus / Yesypchuk wins | YES | 0.41 | 0.75 | 0.41 | lost | -20.5 |
@@ -69,4 +70,3 @@ Total AI predictions logged: 181
 | 2026-12-03 | ai | Miriana Tona wins | YES | 0.20 | 0.40 | 0.20 | lost | -20.91 |
 | 2026-12-03 | ai | Tristan McCormick wins | NO | 0.15 | 0.57 | 0.85 | lost | -21.14 |
 | 2026-12-03 | ai | Dakotah Bobo wins | NO | 0.37 | 0.37 | 0.64 | won | 33.13 |
-| 2026-12-03 | ai | Mell Elizabeth Reasco Gonzalez wins | NO | 0.43 | 0.31 | 0.57 | won | 25.43 |
