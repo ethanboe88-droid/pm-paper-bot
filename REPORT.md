@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-06 01:13 UTC
+# Prediction Market Paper Bot — 2026-12-06 09:27 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -18,31 +18,31 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-40.75** (ROI -3.1% on $1,307 risked)
-- Settled: 67 (won 61, 91%) | Open: 13 | Cash: $99,704.69 of $100,000
-- Kalshi fees paid: $7.37 (included in all P&L above)
+- Realized P&L: **$-38.99** (ROI -2.9% on $1,326 risked)
+- Settled: 68 (won 62, 91%) | Open: 13 | Cash: $99,706.16 of $100,000
+- Kalshi fees paid: $7.54 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 67 | 91% | 94% | -3.1% |
+| 85–100c | 68 | 91% | 94% | -2.9% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 135 resolved predictions:
+Brier score (lower = better), 147 resolved predictions:
 
-- AI: **0.1775**
-- Market: **0.1505**
+- AI: **0.1704**
+- Market: **0.1450**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 42 | 14% |
-| 20–40% | 38 | 24% |
+| 0–20% | 49 | 14% |
+| 20–40% | 39 | 23% |
 | 40–60% | 31 | 48% |
-| 60–80% | 14 | 50% |
-| 80–100% | 10 | 90% |
+| 60–80% | 16 | 56% |
+| 80–100% | 12 | 92% |
 
 Total AI predictions logged: 195
 
@@ -50,7 +50,8 @@ Total AI predictions logged: 195
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | flb | Michal Cieslak wins | NO | 0.91 | - | 0.10 | open | - |
+| 2026-12-06 | flb | Nedbank Golf Challenge: Wyndham Clark wins | NO | 0.88 | - | 0.12 | open | - |
+| 2026-12-06 | flb | Michal Cieslak wins | NO | 0.91 | - | 0.10 | won | 1.76 |
 | 2026-12-05 | flb | Hero World Challenge: Cameron Young wins | NO | 0.89 | - | 0.12 | open | - |
 | 2026-12-05 | ai | Will Xander Schauffele beat Scottie Scheffler in the 3r | NO | 0.51 | 0.04 | 0.50 | open | - |
 | 2026-12-05 | ai | Felipe Meligeni Alves wins | YES | 0.12 | 0.27 | 0.12 | lost | -21.15 |
@@ -69,4 +70,3 @@ Total AI predictions logged: 195
 | 2026-12-03 | flb | Hero World Challenge: J.J. Spaun wins | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-03 | ai | Komano / Villet wins | NO | 0.28 | 0.37 | 0.73 | won | 50.11 |
 | 2026-12-03 | ai | Ivan Dreycopp wins | NO | 0.58 | 0.32 | 0.43 | won | 13.7 |
-| 2026-12-03 | ai | Mathys Domenc wins | YES | 0.36 | 0.56 | 0.35 | won | 34.31 |
