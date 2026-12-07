@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-07 00:37 UTC
+# Prediction Market Paper Bot — 2026-12-07 10:30 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-26.87** (ROI -1.8% on $1,503 risked)
-- Settled: 77 (won 71, 92%) | Open: 7 | Cash: $99,835.86 of $100,000
-- Kalshi fees paid: $7.74 (included in all P&L above)
+- Settled: 77 (won 71, 92%) | Open: 8 | Cash: $99,816.62 of $100,000
+- Kalshi fees paid: $7.87 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 196
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | flb | Boise St. wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-07 | flb | Avengers: Doomsday Rotten Tomatoes score? — Above 95 | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-06 | flb | Dune: Part Three Rotten Tomatoes score? — Above 90 | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-06 | flb | Kai Havertz: score or assist? | NO | 0.95 | - | 0.06 | won | 0.98 |
@@ -69,4 +70,3 @@ Total AI predictions logged: 196
 | 2026-12-04 | ai | Hero World Challenge: Scottie Scheffler wins | NO | 0.46 | 0.43 | 0.55 | lost | -20.53 |
 | 2026-12-04 | flb | Franco Agamenone wins | NO | 0.88 | - | 0.12 | won | 2.47 |
 | 2026-12-04 | flb | Hero World Challenge: Sam Burns wins | NO | 0.91 | - | 0.09 | won | 1.76 |
-| 2026-12-03 | flb | Gaia Maduzzi wins | NO | 0.90 | - | 0.10 | won | 2.06 |
