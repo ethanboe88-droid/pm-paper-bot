@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-08 00:01 UTC
+# Prediction Market Paper Bot — 2026-12-08 04:25 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-26.87** (ROI -1.8% on $1,503 risked)
-- Settled: 77 (won 71, 92%) | Open: 9 | Cash: $99,796.88 of $100,000
-- Kalshi fees paid: $8.03 (included in all P&L above)
+- Settled: 77 (won 71, 92%) | Open: 10 | Cash: $99,777.47 of $100,000
+- Kalshi fees paid: $8.08 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,13 @@ Brier score (lower = better), 160 resolved predictions:
 | 60–80% | 18 | 50% |
 | 80–100% | 12 | 92% |
 
-Total AI predictions logged: 196
+Total AI predictions logged: 204
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | flb | AfrAsia Bank Mauritius Open: Hennie Du Plessis wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-08 | flb | Will Natus Vincere win PGL Major Singapore? | NO | 0.89 | - | 0.12 | open | - |
 | 2026-12-07 | flb | Boise St. wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-07 | flb | Avengers: Doomsday Rotten Tomatoes score? — Above 95 | NO | 0.96 | - | 0.04 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 196
 | 2026-12-04 | ai | Agustin Eduardo Cuellar Lorberg wins | NO | 0.47 | 0.25 | 0.54 | lost | -20.48 |
 | 2026-12-04 | ai | Michiel De Krom wins | NO | 0.29 | 0.47 | 0.71 | lost | -20.71 |
 | 2026-12-04 | ai | Hero World Challenge: Scottie Scheffler wins | NO | 0.46 | 0.43 | 0.55 | lost | -20.53 |
-| 2026-12-04 | flb | Franco Agamenone wins | NO | 0.88 | - | 0.12 | won | 2.47 |
