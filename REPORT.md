@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-08 11:15 UTC
+# Prediction Market Paper Bot — 2026-12-08 22:37 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-26.87** (ROI -1.8% on $1,503 risked)
-- Settled: 77 (won 71, 92%) | Open: 11 | Cash: $99,758.02 of $100,000
-- Kalshi fees paid: $8.13 (included in all P&L above)
+- Settled: 77 (won 71, 92%) | Open: 12 | Cash: $99,738.67 of $100,000
+- Kalshi fees paid: $8.18 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 204
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | flb | PGA Tour Q-School presented by Korn Ferry: Neal Shipley | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-08 | flb | Will Tesla or SpaceX announce a definitive, binding agr | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-08 | flb | AfrAsia Bank Mauritius Open: Hennie Du Plessis wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-08 | flb | Will Natus Vincere win PGL Major Singapore? | NO | 0.89 | - | 0.12 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 204
 | 2026-12-04 | ai | Rus / Yesypchuk wins | YES | 0.41 | 0.75 | 0.41 | lost | -20.5 |
 | 2026-12-04 | ai | Ryan Griffiths wins | NO | 0.51 | 0.02 | 0.50 | open | - |
 | 2026-12-04 | ai | Agustin Eduardo Cuellar Lorberg wins | NO | 0.47 | 0.25 | 0.54 | lost | -20.48 |
-| 2026-12-04 | ai | Michiel De Krom wins | NO | 0.29 | 0.47 | 0.71 | lost | -20.71 |
