@@ -1,16 +1,16 @@
-# Prediction Market Paper Bot — 2026-12-07 10:30 UTC
+# Prediction Market Paper Bot — 2026-12-08 00:01 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-62.58** (ROI -5.2% on $1,204 risked)
-- Settled: 58 (won 23, 40%) | Open: 12 | Cash: $99,688.59 of $100,000
+- Realized P&L: **$-83.84** (ROI -6.8% on $1,225 risked)
+- Settled: 59 (won 23, 39%) | Open: 11 | Cash: $99,688.59 of $100,000
 - Kalshi fees paid: $64.73 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 0–15c | 9 | 0% | 11% | -100.0% |
+| 0–15c | 10 | 0% | 11% | -100.0% |
 | 15–40c | 28 | 32% | 27% | +5.6% |
 | 40–60c | 18 | 61% | 49% | +18.2% |
 | 60–75c | 2 | 100% | 63% | +58.3% |
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-26.87** (ROI -1.8% on $1,503 risked)
-- Settled: 77 (won 71, 92%) | Open: 8 | Cash: $99,816.62 of $100,000
-- Kalshi fees paid: $7.87 (included in all P&L above)
+- Settled: 77 (won 71, 92%) | Open: 9 | Cash: $99,796.88 of $100,000
+- Kalshi fees paid: $8.03 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -28,20 +28,20 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 156 resolved predictions:
+Brier score (lower = better), 160 resolved predictions:
 
-- AI: **0.1686**
-- Market: **0.1435**
+- AI: **0.1700**
+- Market: **0.1452**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 56 | 14% |
-| 20–40% | 40 | 22% |
+| 0–20% | 57 | 14% |
+| 20–40% | 41 | 22% |
 | 40–60% | 32 | 50% |
-| 60–80% | 16 | 56% |
+| 60–80% | 18 | 50% |
 | 80–100% | 12 | 92% |
 
 Total AI predictions logged: 196
@@ -50,6 +50,7 @@ Total AI predictions logged: 196
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | flb | Will Natus Vincere win PGL Major Singapore? | NO | 0.89 | - | 0.12 | open | - |
 | 2026-12-07 | flb | Boise St. wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-07 | flb | Avengers: Doomsday Rotten Tomatoes score? — Above 95 | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-06 | flb | Dune: Part Three Rotten Tomatoes score? — Above 90 | NO | 0.95 | - | 0.06 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 196
 | 2026-12-04 | ai | Michiel De Krom wins | NO | 0.29 | 0.47 | 0.71 | lost | -20.71 |
 | 2026-12-04 | ai | Hero World Challenge: Scottie Scheffler wins | NO | 0.46 | 0.43 | 0.55 | lost | -20.53 |
 | 2026-12-04 | flb | Franco Agamenone wins | NO | 0.88 | - | 0.12 | won | 2.47 |
-| 2026-12-04 | flb | Hero World Challenge: Sam Burns wins | NO | 0.91 | - | 0.09 | won | 1.76 |
