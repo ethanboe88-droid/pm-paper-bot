@@ -1,11 +1,11 @@
-# Prediction Market Paper Bot — 2026-12-09 07:10 UTC
+# Prediction Market Paper Bot — 2026-12-09 22:44 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-83.84** (ROI -6.8% on $1,225 risked)
-- Settled: 59 (won 23, 39%) | Open: 11 | Cash: $99,688.59 of $100,000
+- Realized P&L: **$-103.88** (ROI -8.3% on $1,245 risked)
+- Settled: 60 (won 23, 38%) | Open: 10 | Cash: $99,688.59 of $100,000
 - Kalshi fees paid: $64.73 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
@@ -13,36 +13,36 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 | 0–15c | 10 | 0% | 11% | -100.0% |
 | 15–40c | 28 | 32% | 27% | +5.6% |
 | 40–60c | 18 | 61% | 49% | +18.2% |
-| 60–75c | 2 | 100% | 63% | +58.3% |
+| 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 1 | 100% | 81% | +23.3% |
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-26.87** (ROI -1.8% on $1,503 risked)
-- Settled: 77 (won 71, 92%) | Open: 14 | Cash: $99,699.71 of $100,000
-- Kalshi fees paid: $8.26 (included in all P&L above)
+- Realized P&L: **$-24.21** (ROI -1.6% on $1,561 risked)
+- Settled: 80 (won 74, 92%) | Open: 12 | Cash: $99,740.67 of $100,000
+- Kalshi fees paid: $8.33 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 77 | 92% | 94% | -1.8% |
+| 85–100c | 80 | 92% | 94% | -1.6% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 161 resolved predictions:
+Brier score (lower = better), 168 resolved predictions:
 
-- AI: **0.1707**
-- Market: **0.1456**
+- AI: **0.1686**
+- Market: **0.1433**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 57 | 14% |
-| 20–40% | 41 | 22% |
-| 40–60% | 33 | 52% |
+| 0–20% | 59 | 14% |
+| 20–40% | 43 | 23% |
+| 40–60% | 34 | 53% |
 | 60–80% | 18 | 50% |
-| 80–100% | 12 | 92% |
+| 80–100% | 14 | 93% |
 
 Total AI predictions logged: 215
 
@@ -50,6 +50,7 @@ Total AI predictions logged: 215
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | flb | AfrAsia Bank Mauritius Open: Jayden Schaper wins | NO | 0.95 | - | 0.05 | open | - |
 | 2026-12-09 | flb | AfrAsia Bank Mauritius Open: Dean Burmester wins | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-09 | flb | PGA Tour Q-School presented by Korn Ferry: Chris Kirk w | NO | 0.98 | - | 0.03 | open | - |
 | 2026-12-08 | flb | PGA Tour Q-School presented by Korn Ferry: Neal Shipley | NO | 0.96 | - | 0.04 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 215
 | 2026-12-05 | flb | Lui Maxted wins | NO | 0.87 | - | 0.14 | lost | -19.32 |
 | 2026-12-05 | flb | Hero World Challenge: Matt Fitzpatrick wins | NO | 0.95 | - | 0.05 | won | 0.99 |
 | 2026-12-04 | flb | Hero World Challenge: Si Woo Kim wins | NO | 0.97 | - | 0.03 | won | 0.55 |
-| 2026-12-04 | ai | Rus / Yesypchuk wins | YES | 0.41 | 0.75 | 0.41 | lost | -20.5 |
