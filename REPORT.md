@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-09 01:20 UTC
+# Prediction Market Paper Bot — 2026-12-09 07:10 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-26.87** (ROI -1.8% on $1,503 risked)
-- Settled: 77 (won 71, 92%) | Open: 13 | Cash: $99,719.06 of $100,000
-- Kalshi fees paid: $8.21 (included in all P&L above)
+- Settled: 77 (won 71, 92%) | Open: 14 | Cash: $99,699.71 of $100,000
+- Kalshi fees paid: $8.26 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 215
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | flb | AfrAsia Bank Mauritius Open: Dean Burmester wins | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-09 | flb | PGA Tour Q-School presented by Korn Ferry: Chris Kirk w | NO | 0.98 | - | 0.03 | open | - |
 | 2026-12-08 | flb | PGA Tour Q-School presented by Korn Ferry: Neal Shipley | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-08 | flb | Will Tesla or SpaceX announce a definitive, binding agr | NO | 0.97 | - | 0.04 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 215
 | 2026-12-05 | flb | Hero World Challenge: Matt Fitzpatrick wins | NO | 0.95 | - | 0.05 | won | 0.99 |
 | 2026-12-04 | flb | Hero World Challenge: Si Woo Kim wins | NO | 0.97 | - | 0.03 | won | 0.55 |
 | 2026-12-04 | ai | Rus / Yesypchuk wins | YES | 0.41 | 0.75 | 0.41 | lost | -20.5 |
-| 2026-12-04 | ai | Ryan Griffiths wins | NO | 0.51 | 0.02 | 0.50 | open | - |
