@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-10 05:44 UTC
+# Prediction Market Paper Bot — 2026-12-10 11:33 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-24.21** (ROI -1.6% on $1,561 risked)
-- Settled: 80 (won 74, 92%) | Open: 13 | Cash: $99,720.63 of $100,000
-- Kalshi fees paid: $8.40 (included in all P&L above)
+- Settled: 80 (won 74, 92%) | Open: 14 | Cash: $99,701.30 of $100,000
+- Kalshi fees paid: $8.45 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -28,10 +28,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 168 resolved predictions:
+Brier score (lower = better), 169 resolved predictions:
 
-- AI: **0.1686**
-- Market: **0.1433**
+- AI: **0.1683**
+- Market: **0.1431**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -39,7 +39,7 @@ Brier score (lower = better), 168 resolved predictions:
 | AI said | Count | Actually YES |
 |---|---|---|
 | 0–20% | 59 | 14% |
-| 20–40% | 43 | 23% |
+| 20–40% | 44 | 23% |
 | 40–60% | 34 | 53% |
 | 60–80% | 18 | 50% |
 | 80–100% | 14 | 93% |
@@ -50,6 +50,7 @@ Total AI predictions logged: 222
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Laurie Canter wins | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Casey Jarvis wins | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-10 | ai | Will Diesel Price on December 31, 2026 be above $4.90? | YES | 0.51 | 0.65 | 0.50 | open | - |
 | 2026-12-10 | ai | Will it rain in Denver on Christmas? | NO | 0.78 | 0.10 | 0.23 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 222
 | 2026-12-06 | flb | Michal Cieslak wins | NO | 0.91 | - | 0.10 | won | 1.76 |
 | 2026-12-05 | flb | Hero World Challenge: Cameron Young wins | NO | 0.89 | - | 0.12 | won | 2.26 |
 | 2026-12-05 | ai | Will Xander Schauffele beat Scottie Scheffler in the 3r | NO | 0.51 | 0.04 | 0.50 | open | - |
-| 2026-12-05 | ai | Felipe Meligeni Alves wins | YES | 0.12 | 0.27 | 0.12 | lost | -21.15 |
