@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-09 22:44 UTC
+# Prediction Market Paper Bot — 2026-12-10 05:44 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-103.88** (ROI -8.3% on $1,245 risked)
-- Settled: 60 (won 23, 38%) | Open: 10 | Cash: $99,688.59 of $100,000
-- Kalshi fees paid: $64.73 (included in all P&L above)
+- Settled: 60 (won 23, 38%) | Open: 13 | Cash: $99,627.41 of $100,000
+- Kalshi fees paid: $66.68 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-24.21** (ROI -1.6% on $1,561 risked)
-- Settled: 80 (won 74, 92%) | Open: 12 | Cash: $99,740.67 of $100,000
-- Kalshi fees paid: $8.33 (included in all P&L above)
+- Settled: 80 (won 74, 92%) | Open: 13 | Cash: $99,720.63 of $100,000
+- Kalshi fees paid: $8.40 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,16 @@ Brier score (lower = better), 168 resolved predictions:
 | 60–80% | 18 | 50% |
 | 80–100% | 14 | 93% |
 
-Total AI predictions logged: 215
+Total AI predictions logged: 222
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Casey Jarvis wins | NO | 0.95 | - | 0.06 | open | - |
+| 2026-12-10 | ai | Will Diesel Price on December 31, 2026 be above $4.90? | YES | 0.51 | 0.65 | 0.50 | open | - |
+| 2026-12-10 | ai | Will it rain in Denver on Christmas? | NO | 0.78 | 0.10 | 0.23 | open | - |
+| 2026-12-10 | ai | Werwulf Rotten Tomatoes score? — Above 85 | YES | 0.32 | 0.50 | 0.30 | open | - |
 | 2026-12-09 | flb | AfrAsia Bank Mauritius Open: Jayden Schaper wins | NO | 0.95 | - | 0.05 | open | - |
 | 2026-12-09 | flb | AfrAsia Bank Mauritius Open: Dean Burmester wins | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-09 | flb | PGA Tour Q-School presented by Korn Ferry: Chris Kirk w | NO | 0.98 | - | 0.03 | open | - |
@@ -66,7 +70,3 @@ Total AI predictions logged: 215
 | 2026-12-05 | flb | Hero World Challenge: Cameron Young wins | NO | 0.89 | - | 0.12 | won | 2.26 |
 | 2026-12-05 | ai | Will Xander Schauffele beat Scottie Scheffler in the 3r | NO | 0.51 | 0.04 | 0.50 | open | - |
 | 2026-12-05 | ai | Felipe Meligeni Alves wins | YES | 0.12 | 0.27 | 0.12 | lost | -21.15 |
-| 2026-12-05 | flb | Hero World Challenge: Xander Schauffele wins | NO | 0.92 | - | 0.10 | won | 1.62 |
-| 2026-12-05 | flb | Lui Maxted wins | NO | 0.87 | - | 0.14 | lost | -19.32 |
-| 2026-12-05 | flb | Hero World Challenge: Matt Fitzpatrick wins | NO | 0.95 | - | 0.05 | won | 0.99 |
-| 2026-12-04 | flb | Hero World Challenge: Si Woo Kim wins | NO | 0.97 | - | 0.03 | won | 0.55 |
