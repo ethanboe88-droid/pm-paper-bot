@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-11 04:44 UTC
+# Prediction Market Paper Bot — 2026-12-11 07:41 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-187.71** (ROI -14.1% on $1,329 risked)
-- Settled: 64 (won 23, 36%) | Open: 9 | Cash: $99,627.41 of $100,000
-- Kalshi fees paid: $66.68 (included in all P&L above)
+- Settled: 64 (won 23, 36%) | Open: 16 | Cash: $99,484.68 of $100,000
+- Kalshi fees paid: $71.64 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-21.86** (ROI -1.4% on $1,601 risked)
-- Settled: 82 (won 76, 93%) | Open: 13 | Cash: $99,723.98 of $100,000
-- Kalshi fees paid: $8.63 (included in all P&L above)
+- Settled: 82 (won 76, 93%) | Open: 14 | Cash: $99,704.35 of $100,000
+- Kalshi fees paid: $8.73 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,20 @@ Brier score (lower = better), 179 resolved predictions:
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
-Total AI predictions logged: 222
+Total AI predictions logged: 241
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-11 | flb | Will the CEO of NVIDIA Corporation leave in 2026? | NO | 0.93 | - | 0.07 | open | - |
+| 2026-12-11 | ai | Will Ethereum reach below $1250.00 by Jan 1, 2027 at 12 | NO | 0.65 | 0.20 | 0.36 | open | - |
+| 2026-12-11 | ai | Will Anthropic release Claude 6+ (any family) before De | NO | 0.80 | 0.04 | 0.20 | open | - |
+| 2026-12-11 | ai | Will average **gas prices** be above $3.40? — Above 3.4 | YES | 0.26 | 0.50 | 0.26 | open | - |
+| 2026-12-11 | ai | Werwulf Rotten Tomatoes score? — Above 80 | YES | 0.21 | 0.45 | 0.20 | open | - |
+| 2026-12-11 | ai | Will BTC trimmed mean be below $40000.00 by 11:59 PM ET | NO | 0.61 | 0.10 | 0.40 | open | - |
+| 2026-12-11 | ai | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.83 | 0.04 | 0.17 | open | - |
+| 2026-12-11 | ai | Will the CEO of NVIDIA Corporation leave in 2026? | YES | 0.08 | 0.45 | 0.07 | open | - |
 | 2026-12-11 | flb | PGA Tour Q-School presented by Korn Ferry: Adrien Dumon | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Laurie Canter wins | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Casey Jarvis wins | NO | 0.95 | - | 0.06 | open | - |
@@ -62,11 +70,3 @@ Total AI predictions logged: 222
 | 2026-12-08 | flb | PGA Tour Q-School presented by Korn Ferry: Neal Shipley | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-08 | flb | Will Tesla or SpaceX announce a definitive, binding agr | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-08 | flb | AfrAsia Bank Mauritius Open: Hennie Du Plessis wins | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-08 | flb | Will Natus Vincere win PGL Major Singapore? | NO | 0.89 | - | 0.12 | open | - |
-| 2026-12-07 | flb | Boise St. wins | NO | 0.91 | - | 0.10 | open | - |
-| 2026-12-07 | flb | Avengers: Doomsday Rotten Tomatoes score? — Above 95 | NO | 0.96 | - | 0.04 | open | - |
-| 2026-12-06 | flb | Dune: Part Three Rotten Tomatoes score? — Above 90 | NO | 0.95 | - | 0.06 | open | - |
-| 2026-12-06 | flb | Kai Havertz: score or assist? | NO | 0.95 | - | 0.06 | won | 0.98 |
-| 2026-12-06 | flb | Nedbank Golf Challenge: Wyndham Clark wins | NO | 0.88 | - | 0.12 | won | 2.47 |
-| 2026-12-06 | flb | Michal Cieslak wins | NO | 0.91 | - | 0.10 | won | 1.76 |
-| 2026-12-05 | flb | Hero World Challenge: Cameron Young wins | NO | 0.89 | - | 0.12 | won | 2.26 |
