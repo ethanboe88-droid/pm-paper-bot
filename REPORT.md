@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-11 07:41 UTC
+# Prediction Market Paper Bot — 2026-12-11 22:22 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-21.86** (ROI -1.4% on $1,601 risked)
-- Settled: 82 (won 76, 93%) | Open: 14 | Cash: $99,704.35 of $100,000
-- Kalshi fees paid: $8.73 (included in all P&L above)
+- Settled: 82 (won 76, 93%) | Open: 15 | Cash: $99,685.09 of $100,000
+- Kalshi fees paid: $8.79 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 241
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-11 | flb | Who will win Heisman Trophy? — Devon Dampier | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-11 | flb | Will the CEO of NVIDIA Corporation leave in 2026? | NO | 0.93 | - | 0.07 | open | - |
 | 2026-12-11 | ai | Will Ethereum reach below $1250.00 by Jan 1, 2027 at 12 | NO | 0.65 | 0.20 | 0.36 | open | - |
 | 2026-12-11 | ai | Will Anthropic release Claude 6+ (any family) before De | NO | 0.80 | 0.04 | 0.20 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 241
 | 2026-12-09 | flb | PGA Tour Q-School presented by Korn Ferry: Chris Kirk w | NO | 0.98 | - | 0.03 | open | - |
 | 2026-12-08 | flb | PGA Tour Q-School presented by Korn Ferry: Neal Shipley | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-08 | flb | Will Tesla or SpaceX announce a definitive, binding agr | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-08 | flb | AfrAsia Bank Mauritius Open: Hennie Du Plessis wins | NO | 0.97 | - | 0.04 | open | - |
