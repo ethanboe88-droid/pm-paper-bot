@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-12 07:46 UTC
+# Prediction Market Paper Bot — 2026-12-12 11:58 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-21.86** (ROI -1.4% on $1,601 risked)
-- Settled: 82 (won 76, 93%) | Open: 16 | Cash: $99,665.56 of $100,000
-- Kalshi fees paid: $8.96 (included in all P&L above)
+- Settled: 82 (won 76, 93%) | Open: 17 | Cash: $99,646.10 of $100,000
+- Kalshi fees paid: $9.00 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 252
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-12 | flb | BTC price  on Jan 1, 2027? — 60,000 to 64,999.99 | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-12 | flb | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.88 | - | 0.12 | open | - |
 | 2026-12-12 | ai | Will Donald Trump meet in person Gadi Eisenkot before J | YES | 0.34 | 0.50 | 0.33 | open | - |
 | 2026-12-12 | ai | Will Taylor Swift (Taylor's Version) be announced this  | NO | 0.68 | 0.04 | 0.33 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 252
 | 2026-12-10 | ai | Will Diesel Price on December 31, 2026 be above $4.90? | YES | 0.51 | 0.65 | 0.50 | open | - |
 | 2026-12-10 | ai | Will it rain in Denver on Christmas? | NO | 0.78 | 0.10 | 0.23 | open | - |
 | 2026-12-10 | ai | Werwulf Rotten Tomatoes score? — Above 85 | YES | 0.32 | 0.50 | 0.30 | open | - |
-| 2026-12-09 | flb | AfrAsia Bank Mauritius Open: Jayden Schaper wins | NO | 0.95 | - | 0.05 | open | - |
