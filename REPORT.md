@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-13 05:59 UTC
+# Prediction Market Paper Bot — 2026-12-13 20:19 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -18,27 +18,27 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-21.12** (ROI -1.3% on $1,620 risked)
-- Settled: 83 (won 77, 93%) | Open: 18 | Cash: $99,627.20 of $100,000
-- Kalshi fees paid: $9.16 (included in all P&L above)
+- Realized P&L: **$-15.03** (ROI -0.9% on $1,738 risked)
+- Settled: 89 (won 83, 93%) | Open: 13 | Cash: $99,731.22 of $100,000
+- Kalshi fees paid: $9.36 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 83 | 93% | 94% | -1.3% |
+| 85–100c | 89 | 93% | 94% | -0.9% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 183 resolved predictions:
+Brier score (lower = better), 186 resolved predictions:
 
-- AI: **0.1712**
-- Market: **0.1406**
+- AI: **0.1686**
+- Market: **0.1384**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 60 | 13% |
+| 0–20% | 63 | 13% |
 | 20–40% | 48 | 23% |
 | 40–60% | 38 | 47% |
 | 60–80% | 19 | 47% |
@@ -50,6 +50,7 @@ Total AI predictions logged: 257
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | flb | GTA VI · 33 million+ sold-in units before Jan 2027? — A | NO | 0.86 | - | 0.14 | open | - |
 | 2026-12-13 | flb | BTC price on Jan 1, 2027? — 55,000 to 59,999.99 | NO | 0.92 | - | 0.08 | open | - |
 | 2026-12-13 | ai | Will legislation principally aimed at establishing a fe | NO | 0.83 | 0.04 | 0.19 | open | - |
 | 2026-12-13 | flb | Will BTC trimmed mean be above $65000.00 by 11:59 PM ET | NO | 0.97 | - | 0.04 | open | - |
@@ -68,5 +69,4 @@ Total AI predictions logged: 257
 | 2026-12-11 | ai | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.83 | 0.04 | 0.17 | open | - |
 | 2026-12-11 | ai | Will the CEO of NVIDIA Corporation leave in 2026? | YES | 0.08 | 0.45 | 0.07 | open | - |
 | 2026-12-11 | flb | PGA Tour Q-School presented by Korn Ferry: Adrien Dumon | NO | 0.87 | - | 0.14 | open | - |
-| 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Laurie Canter wins | NO | 0.96 | - | 0.04 | open | - |
-| 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Casey Jarvis wins | NO | 0.95 | - | 0.06 | open | - |
+| 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Laurie Canter wins | NO | 0.96 | - | 0.04 | won | 0.67 |
