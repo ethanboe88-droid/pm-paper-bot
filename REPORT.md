@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-13 04:52 UTC
+# Prediction Market Paper Bot — 2026-12-13 05:59 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-187.71** (ROI -14.1% on $1,329 risked)
-- Settled: 64 (won 23, 36%) | Open: 19 | Cash: $99,423.31 of $100,000
-- Kalshi fees paid: $73.62 (included in all P&L above)
+- Settled: 64 (won 23, 36%) | Open: 20 | Cash: $99,403.15 of $100,000
+- Kalshi fees paid: $73.86 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-21.12** (ROI -1.3% on $1,620 risked)
-- Settled: 83 (won 77, 93%) | Open: 17 | Cash: $99,646.65 of $100,000
-- Kalshi fees paid: $9.05 (included in all P&L above)
+- Settled: 83 (won 77, 93%) | Open: 18 | Cash: $99,627.20 of $100,000
+- Kalshi fees paid: $9.16 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,14 @@ Brier score (lower = better), 183 resolved predictions:
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
-Total AI predictions logged: 252
+Total AI predictions logged: 257
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | flb | BTC price on Jan 1, 2027? — 55,000 to 59,999.99 | NO | 0.92 | - | 0.08 | open | - |
+| 2026-12-13 | ai | Will legislation principally aimed at establishing a fe | NO | 0.83 | 0.04 | 0.19 | open | - |
 | 2026-12-13 | flb | Will BTC trimmed mean be above $65000.00 by 11:59 PM ET | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-12 | flb | BTC price  on Jan 1, 2027? — 60,000 to 64,999.99 | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-12 | flb | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.88 | - | 0.12 | open | - |
@@ -68,5 +70,3 @@ Total AI predictions logged: 252
 | 2026-12-11 | flb | PGA Tour Q-School presented by Korn Ferry: Adrien Dumon | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Laurie Canter wins | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Casey Jarvis wins | NO | 0.95 | - | 0.06 | open | - |
-| 2026-12-10 | ai | Will Diesel Price on December 31, 2026 be above $4.90? | YES | 0.51 | 0.65 | 0.50 | open | - |
-| 2026-12-10 | ai | Will it rain in Denver on Christmas? | NO | 0.78 | 0.10 | 0.23 | open | - |
