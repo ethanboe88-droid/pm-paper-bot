@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-12 11:58 UTC
+# Prediction Market Paper Bot — 2026-12-13 04:52 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -18,20 +18,20 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-21.86** (ROI -1.4% on $1,601 risked)
-- Settled: 82 (won 76, 93%) | Open: 17 | Cash: $99,646.10 of $100,000
-- Kalshi fees paid: $9.00 (included in all P&L above)
+- Realized P&L: **$-21.12** (ROI -1.3% on $1,620 risked)
+- Settled: 83 (won 77, 93%) | Open: 17 | Cash: $99,646.65 of $100,000
+- Kalshi fees paid: $9.05 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 82 | 93% | 94% | -1.4% |
+| 85–100c | 83 | 93% | 94% | -1.3% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 182 resolved predictions:
+Brier score (lower = better), 183 resolved predictions:
 
-- AI: **0.1719**
-- Market: **0.1410**
+- AI: **0.1712**
+- Market: **0.1406**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -39,7 +39,7 @@ Brier score (lower = better), 182 resolved predictions:
 | AI said | Count | Actually YES |
 |---|---|---|
 | 0–20% | 60 | 13% |
-| 20–40% | 47 | 23% |
+| 20–40% | 48 | 23% |
 | 40–60% | 38 | 47% |
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
@@ -50,12 +50,13 @@ Total AI predictions logged: 252
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | flb | Will BTC trimmed mean be above $65000.00 by 11:59 PM ET | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-12 | flb | BTC price  on Jan 1, 2027? — 60,000 to 64,999.99 | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-12 | flb | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.88 | - | 0.12 | open | - |
 | 2026-12-12 | ai | Will Donald Trump meet in person Gadi Eisenkot before J | YES | 0.34 | 0.50 | 0.33 | open | - |
 | 2026-12-12 | ai | Will Taylor Swift (Taylor's Version) be announced this  | NO | 0.68 | 0.04 | 0.33 | open | - |
 | 2026-12-12 | ai | Will Mike Waltz be out as Ambassador to the United Nati | NO | 0.57 | 0.35 | 0.43 | open | - |
-| 2026-12-11 | flb | Who will win Heisman Trophy? — Devon Dampier | NO | 0.96 | - | 0.04 | open | - |
+| 2026-12-11 | flb | Who will win Heisman Trophy? — Devon Dampier | NO | 0.96 | - | 0.04 | won | 0.74 |
 | 2026-12-11 | flb | Will the CEO of NVIDIA Corporation leave in 2026? | NO | 0.93 | - | 0.07 | open | - |
 | 2026-12-11 | ai | Will Ethereum reach below $1250.00 by Jan 1, 2027 at 12 | NO | 0.65 | 0.20 | 0.36 | open | - |
 | 2026-12-11 | ai | Will Anthropic release Claude 6+ (any family) before De | NO | 0.80 | 0.04 | 0.20 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 252
 | 2026-12-10 | flb | AfrAsia Bank Mauritius Open: Casey Jarvis wins | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-10 | ai | Will Diesel Price on December 31, 2026 be above $4.90? | YES | 0.51 | 0.65 | 0.50 | open | - |
 | 2026-12-10 | ai | Will it rain in Denver on Christmas? | NO | 0.78 | 0.10 | 0.23 | open | - |
-| 2026-12-10 | ai | Werwulf Rotten Tomatoes score? — Above 85 | YES | 0.32 | 0.50 | 0.30 | open | - |
