@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-14 05:42 UTC
+# Prediction Market Paper Bot — 2026-12-14 09:08 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 11 | Cash: $99,773.49 of $100,000
-- Kalshi fees paid: $9.45 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 12 | Cash: $99,753.66 of $100,000
+- Kalshi fees paid: $9.54 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 259
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-14 | flb | Will Miguel Díaz-Canel leave First Secretary of the Com | NO | 0.94 | - | 0.08 | open | - |
 | 2026-12-14 | flb | BTC price on Jan 1, 2027? — 35,000 to 39,999.99 | NO | 0.94 | - | 0.07 | open | - |
 | 2026-12-13 | flb | GTA VI · 33 million+ sold-in units before Jan 2027? — A | NO | 0.86 | - | 0.14 | open | - |
 | 2026-12-13 | flb | BTC price on Jan 1, 2027? — 55,000 to 59,999.99 | NO | 0.92 | - | 0.08 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 259
 | 2026-12-11 | ai | Will BTC trimmed mean be below $40000.00 by 11:59 PM ET | NO | 0.61 | 0.10 | 0.40 | open | - |
 | 2026-12-11 | ai | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.83 | 0.04 | 0.17 | open | - |
 | 2026-12-11 | ai | Will the CEO of NVIDIA Corporation leave in 2026? | YES | 0.08 | 0.45 | 0.07 | open | - |
-| 2026-12-11 | flb | PGA Tour Q-School presented by Korn Ferry: Adrien Dumon | NO | 0.87 | - | 0.14 | won | 2.68 |
