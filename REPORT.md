@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-15 07:01 UTC
+# Prediction Market Paper Bot — 2026-12-15 12:02 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-169.17** (ROI -12.3% on $1,370 risked)
-- Settled: 66 (won 24, 36%) | Open: 18 | Cash: $99,463.15 of $100,000
-- Kalshi fees paid: $73.86 (included in all P&L above)
+- Settled: 66 (won 24, 36%) | Open: 19 | Cash: $99,442.46 of $100,000
+- Kalshi fees paid: $74.75 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 13 | Cash: $99,734.28 of $100,000
-- Kalshi fees paid: $9.66 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 14 | Cash: $99,714.26 of $100,000
+- Kalshi fees paid: $9.73 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,14 @@ Brier score (lower = better), 192 resolved predictions:
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
-Total AI predictions logged: 259
+Total AI predictions logged: 263
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-15 | flb | Will Jensen Huang meet Trump in person before Jan 1, 20 | NO | 0.95 | - | 0.06 | open | - |
+| 2026-12-15 | ai | Pendulum Rotten Tomatoes score? — Above 55 | NO | 0.36 | 0.52 | 0.65 | open | - |
 | 2026-12-15 | flb | BTC price on Jan 1, 2027? — 30,000 to 34,999.99 | NO | 0.92 | - | 0.09 | open | - |
 | 2026-12-14 | flb | Will Miguel Díaz-Canel leave First Secretary of the Com | NO | 0.94 | - | 0.08 | open | - |
 | 2026-12-14 | flb | BTC price on Jan 1, 2027? — 35,000 to 39,999.99 | NO | 0.94 | - | 0.07 | open | - |
@@ -68,5 +70,3 @@ Total AI predictions logged: 259
 | 2026-12-11 | ai | Will Anthropic release Claude 6+ (any family) before De | NO | 0.80 | 0.04 | 0.20 | open | - |
 | 2026-12-11 | ai | Will average **gas prices** be above $3.40? — Above 3.4 | YES | 0.26 | 0.50 | 0.26 | open | - |
 | 2026-12-11 | ai | Werwulf Rotten Tomatoes score? — Above 80 | YES | 0.21 | 0.45 | 0.20 | open | - |
-| 2026-12-11 | ai | Will BTC trimmed mean be below $40000.00 by 11:59 PM ET | NO | 0.61 | 0.10 | 0.40 | open | - |
-| 2026-12-11 | ai | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.83 | 0.04 | 0.17 | open | - |
