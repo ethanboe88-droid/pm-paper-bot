@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-16 22:39 UTC
+# Prediction Market Paper Bot — 2026-12-16 22:45 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 18 | Cash: $99,636.38 of $100,000
-- Kalshi fees paid: $10.05 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 19 | Cash: $99,617.12 of $100,000
+- Kalshi fees paid: $10.11 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 270
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | flb | Will Bitcoin exceed $60,000 before Jan 1, 2027? — Above | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Francis Hogan wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Will Jensen Huang receive a presidential pardon before  | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Will Mohammed bin Salman leave Crown Prince of Saudi Ar | NO | 0.97 | - | 0.04 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 270
 | 2026-12-12 | ai | Will Donald Trump meet in person Gadi Eisenkot before J | YES | 0.34 | 0.50 | 0.33 | open | - |
 | 2026-12-12 | ai | Will Taylor Swift (Taylor's Version) be announced this  | NO | 0.68 | 0.04 | 0.33 | open | - |
 | 2026-12-12 | ai | Will Mike Waltz be out as Ambassador to the United Nati | NO | 0.57 | 0.35 | 0.43 | open | - |
-| 2026-12-11 | flb | Who will win Heisman Trophy? — Devon Dampier | NO | 0.96 | - | 0.04 | won | 0.74 |
