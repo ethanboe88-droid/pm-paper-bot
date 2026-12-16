@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-16 07:24 UTC
+# Prediction Market Paper Bot — 2026-12-16 14:49 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 16 | Cash: $99,675.28 of $100,000
-- Kalshi fees paid: $9.95 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 17 | Cash: $99,655.83 of $100,000
+- Kalshi fees paid: $10.00 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 266
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | flb | Will Jensen Huang receive a presidential pardon before  | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Will Mohammed bin Salman leave Crown Prince of Saudi Ar | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | ai | Will BTC trimmed mean be below $35000.00 by 11:59 PM ET | NO | 0.81 | 0.04 | 0.20 | open | - |
 | 2026-12-16 | flb | BTC price on Jan 1, 2027? — 50,000 to 54,999.99 | NO | 0.88 | - | 0.12 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 266
 | 2026-12-12 | ai | Will Mike Waltz be out as Ambassador to the United Nati | NO | 0.57 | 0.35 | 0.43 | open | - |
 | 2026-12-11 | flb | Who will win Heisman Trophy? — Devon Dampier | NO | 0.96 | - | 0.04 | won | 0.74 |
 | 2026-12-11 | flb | Will the CEO of NVIDIA Corporation leave in 2026? | NO | 0.93 | - | 0.07 | open | - |
-| 2026-12-11 | ai | Will Ethereum reach below $1250.00 by Jan 1, 2027 at 12 | NO | 0.65 | 0.20 | 0.36 | open | - |
