@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-17 16:54 UTC
+# Prediction Market Paper Bot — 2026-12-17 19:46 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-169.17** (ROI -12.3% on $1,370 risked)
-- Settled: 66 (won 24, 36%) | Open: 20 | Cash: $99,422.76 of $100,000
-- Kalshi fees paid: $75.01 (included in all P&L above)
+- Settled: 66 (won 24, 36%) | Open: 22 | Cash: $99,382.97 of $100,000
+- Kalshi fees paid: $75.78 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 22 | Cash: $99,558.53 of $100,000
-- Kalshi fees paid: $10.62 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 23 | Cash: $99,539.08 of $100,000
+- Kalshi fees paid: $10.67 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,15 @@ Brier score (lower = better), 193 resolved predictions:
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
-Total AI predictions logged: 270
+Total AI predictions logged: 274
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | flb | PNC Championship: Team Duval wins | NO | 0.97 | - | 0.04 | open | - |
+| 2026-12-17 | ai | Will Donald Trump's approval rating be below 36% during | NO | 0.59 | 0.30 | 0.42 | open | - |
+| 2026-12-17 | ai | PNC Championship: Team Daly wins | NO | 0.85 | 0.07 | 0.16 | open | - |
 | 2026-12-17 | flb | Liam Paro wins | NO | 0.89 | - | 0.12 | open | - |
 | 2026-12-17 | flb | GTA VI · 50 million+ sold-in units before Jan 2027? — A | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-17 | flb | Will Howard Lutnick be out as Secretary of Commerce bef | NO | 0.88 | - | 0.12 | open | - |
@@ -67,6 +70,3 @@ Total AI predictions logged: 270
 | 2026-12-13 | flb | GTA VI · 33 million+ sold-in units before Jan 2027? — A | NO | 0.86 | - | 0.14 | open | - |
 | 2026-12-13 | flb | BTC price on Jan 1, 2027? — 55,000 to 59,999.99 | NO | 0.92 | - | 0.08 | open | - |
 | 2026-12-13 | ai | Will legislation principally aimed at establishing a fe | NO | 0.83 | 0.04 | 0.19 | open | - |
-| 2026-12-13 | flb | Will BTC trimmed mean be above $65000.00 by 11:59 PM ET | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-12 | flb | BTC price  on Jan 1, 2027? — 60,000 to 64,999.99 | NO | 0.97 | - | 0.03 | open | - |
-| 2026-12-12 | flb | Will Bitcoin be below $35000.00 by Jan 1, 2027 at 12:00 | NO | 0.88 | - | 0.12 | open | - |
