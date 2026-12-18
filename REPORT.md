@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-18 14:21 UTC
+# Prediction Market Paper Bot — 2026-12-18 19:14 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 26 | Cash: $99,480.61 of $100,000
-- Kalshi fees paid: $11.06 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 27 | Cash: $99,461.35 of $100,000
+- Kalshi fees paid: $11.12 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 274
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | flb | How many launches will SpaceX have in 2026? — Above 143 | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | PNC Championship: Team Stenson wins | NO | 0.88 | - | 0.12 | open | - |
 | 2026-12-18 | flb | Will Pete Hegseth be out as Secretary of Defense before | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-18 | flb | PNC Championship: Team Daly wins | NO | 0.88 | - | 0.12 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 274
 | 2026-12-15 | ai | Pendulum Rotten Tomatoes score? — Above 55 | NO | 0.36 | 0.52 | 0.65 | open | - |
 | 2026-12-15 | flb | BTC price on Jan 1, 2027? — 30,000 to 34,999.99 | NO | 0.92 | - | 0.09 | open | - |
 | 2026-12-14 | flb | Will Miguel Díaz-Canel leave First Secretary of the Com | NO | 0.94 | - | 0.08 | open | - |
-| 2026-12-14 | flb | BTC price on Jan 1, 2027? — 35,000 to 39,999.99 | NO | 0.94 | - | 0.07 | open | - |
