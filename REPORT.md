@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-18 19:47 UTC
+# Prediction Market Paper Bot — 2026-12-18 23:03 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 28 | Cash: $99,441.92 of $100,000
-- Kalshi fees paid: $11.23 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 29 | Cash: $99,422.66 of $100,000
+- Kalshi fees paid: $11.29 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -28,9 +28,9 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 193 resolved predictions:
+Brier score (lower = better), 194 resolved predictions:
 
-- AI: **0.1659**
+- AI: **0.1658**
 - Market: **0.1378**
 - Market is beating the AI so far
 
@@ -40,7 +40,7 @@ Brier score (lower = better), 193 resolved predictions:
 |---|---|---|
 | 0–20% | 66 | 12% |
 | 20–40% | 49 | 22% |
-| 40–60% | 41 | 44% |
+| 40–60% | 42 | 43% |
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
@@ -50,6 +50,7 @@ Total AI predictions logged: 280
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | flb | Will Vladimir Putin visit the United States before Jan  | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | Will legislation designated as, or substantively servin | NO | 0.92 | - | 0.10 | open | - |
 | 2026-12-18 | ai | Will New England win the MLS Cup? | YES | 0.24 | 0.37 | 0.23 | open | - |
 | 2026-12-18 | ai | How many launches will SpaceX have in 2026? — Above 142 | NO | 0.28 | 0.04 | 0.73 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 280
 | 2026-12-16 | flb | Will Jensen Huang receive a presidential pardon before  | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Will Mohammed bin Salman leave Crown Prince of Saudi Ar | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | ai | Will BTC trimmed mean be below $35000.00 by 11:59 PM ET | NO | 0.81 | 0.04 | 0.20 | open | - |
-| 2026-12-16 | flb | BTC price on Jan 1, 2027? — 50,000 to 54,999.99 | NO | 0.88 | - | 0.12 | open | - |
