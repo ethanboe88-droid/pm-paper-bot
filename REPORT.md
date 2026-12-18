@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-18 19:14 UTC
+# Prediction Market Paper Bot — 2026-12-18 19:47 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-169.17** (ROI -12.3% on $1,370 risked)
-- Settled: 66 (won 24, 36%) | Open: 22 | Cash: $99,382.97 of $100,000
-- Kalshi fees paid: $75.78 (included in all P&L above)
+- Settled: 66 (won 24, 36%) | Open: 25 | Cash: $99,321.25 of $100,000
+- Kalshi fees paid: $78.20 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 27 | Cash: $99,461.35 of $100,000
-- Kalshi fees paid: $11.12 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 28 | Cash: $99,441.92 of $100,000
+- Kalshi fees paid: $11.23 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,16 @@ Brier score (lower = better), 193 resolved predictions:
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
-Total AI predictions logged: 274
+Total AI predictions logged: 280
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | flb | Will legislation designated as, or substantively servin | NO | 0.92 | - | 0.10 | open | - |
+| 2026-12-18 | ai | Will New England win the MLS Cup? | YES | 0.24 | 0.37 | 0.23 | open | - |
+| 2026-12-18 | ai | How many launches will SpaceX have in 2026? — Above 142 | NO | 0.28 | 0.04 | 0.73 | open | - |
+| 2026-12-18 | ai | PNC Championship: Team Young wins | NO | 0.75 | 0.07 | 0.26 | open | - |
 | 2026-12-18 | flb | How many launches will SpaceX have in 2026? — Above 143 | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | PNC Championship: Team Stenson wins | NO | 0.88 | - | 0.12 | open | - |
 | 2026-12-18 | flb | Will Pete Hegseth be out as Secretary of Defense before | NO | 0.97 | - | 0.03 | open | - |
@@ -66,7 +70,3 @@ Total AI predictions logged: 274
 | 2026-12-16 | flb | Will Mohammed bin Salman leave Crown Prince of Saudi Ar | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | ai | Will BTC trimmed mean be below $35000.00 by 11:59 PM ET | NO | 0.81 | 0.04 | 0.20 | open | - |
 | 2026-12-16 | flb | BTC price on Jan 1, 2027? — 50,000 to 54,999.99 | NO | 0.88 | - | 0.12 | open | - |
-| 2026-12-15 | flb | Will Jensen Huang meet Trump in person before Jan 1, 20 | NO | 0.95 | - | 0.06 | open | - |
-| 2026-12-15 | ai | Pendulum Rotten Tomatoes score? — Above 55 | NO | 0.36 | 0.52 | 0.65 | open | - |
-| 2026-12-15 | flb | BTC price on Jan 1, 2027? — 30,000 to 34,999.99 | NO | 0.92 | - | 0.09 | open | - |
-| 2026-12-14 | flb | Will Miguel Díaz-Canel leave First Secretary of the Com | NO | 0.94 | - | 0.08 | open | - |
