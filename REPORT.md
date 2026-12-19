@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-19 09:37 UTC
+# Prediction Market Paper Bot — 2026-12-19 15:35 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 31 | Cash: $99,383.32 of $100,000
-- Kalshi fees paid: $11.54 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 32 | Cash: $99,363.49 of $100,000
+- Kalshi fees paid: $11.63 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 280
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | flb | PNC Championship: Team Korda wins | NO | 0.94 | - | 0.07 | open | - |
 | 2026-12-19 | flb | BYU wins | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Kuchar wins | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-18 | flb | Will Vladimir Putin visit the United States before Jan  | NO | 0.96 | - | 0.04 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 280
 | 2026-12-17 | flb | Will Howard Lutnick be out as Secretary of Commerce bef | NO | 0.88 | - | 0.12 | open | - |
 | 2026-12-16 | flb | Will Bitcoin exceed $60,000 before Jan 1, 2027? — Above | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Francis Hogan wins | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-16 | flb | Will Jensen Huang receive a presidential pardon before  | NO | 0.97 | - | 0.04 | open | - |
