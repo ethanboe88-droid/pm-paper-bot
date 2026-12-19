@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-18 23:03 UTC
+# Prediction Market Paper Bot — 2026-12-19 02:37 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 29 | Cash: $99,422.66 of $100,000
-- Kalshi fees paid: $11.29 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 30 | Cash: $99,402.64 of $100,000
+- Kalshi fees paid: $11.36 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Total AI predictions logged: 280
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | flb | PNC Championship: Team Kuchar wins | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-18 | flb | Will Vladimir Putin visit the United States before Jan  | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | Will legislation designated as, or substantively servin | NO | 0.92 | - | 0.10 | open | - |
 | 2026-12-18 | ai | Will New England win the MLS Cup? | YES | 0.24 | 0.37 | 0.23 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 280
 | 2026-12-16 | flb | Francis Hogan wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Will Jensen Huang receive a presidential pardon before  | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Will Mohammed bin Salman leave Crown Prince of Saudi Ar | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-16 | ai | Will BTC trimmed mean be below $35000.00 by 11:59 PM ET | NO | 0.81 | 0.04 | 0.20 | open | - |

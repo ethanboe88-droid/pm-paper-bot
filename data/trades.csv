@@ -211,3 +211,4 @@ KXSPACEXCOUNT-26B-142-1797623209,ai,2026-12-18T19:46:49+00:00,KXSPACEXCOUNT-26B-
 KXMLSCUP-26-NE-1797623223,ai,2026-12-18T19:47:03+00:00,KXMLSCUP-26-NE,Will New England win the MLS Cup?,YES,0.24,83,19.92,1.06,0.37,0.235,0.13,open,,,
 KXNDAA-26JUL-27JAN01-flb-1797623247,flb,2026-12-18T19:47:27+00:00,KXNDAA-26JUL-27JAN01,"Will legislation designated as, or substantively serving as, the National Defense Authorization Act for Fiscal Year 2027 by authorizing national defense programs or defense policy for that fiscal year become law before Jan 1, 2027?",NO,0.92,21,19.32,0.11,,0.1,,open,,,
 KXPUTINUSA-26SEP21-JAN01-flb-1797635016,flb,2026-12-18T23:03:36+00:00,KXPUTINUSA-26SEP21-JAN01,"Will Vladimir Putin visit the United States before Jan 1, 2027?",NO,0.96,20,19.2,0.06,,0.045,,open,,,
+KXCHAMPTOUR-PNC26-KUCH-flb-1797647871,flb,2026-12-19T02:37:51+00:00,KXCHAMPTOUR-PNC26-KUCH,PNC Championship: Team Kuchar wins,NO,0.95,21,19.95,0.07,,0.055,,open,,,
