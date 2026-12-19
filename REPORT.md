@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-19 15:35 UTC
+# Prediction Market Paper Bot — 2026-12-19 19:09 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-190.15** (ROI -13.7% on $1,391 risked)
-- Settled: 67 (won 24, 36%) | Open: 24 | Cash: $99,321.25 of $100,000
-- Kalshi fees paid: $78.20 (included in all P&L above)
+- Settled: 67 (won 24, 36%) | Open: 26 | Cash: $99,279.39 of $100,000
+- Kalshi fees paid: $80.27 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 32 | Cash: $99,363.49 of $100,000
-- Kalshi fees paid: $11.63 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 33 | Cash: $99,344.23 of $100,000
+- Kalshi fees paid: $11.69 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,15 @@ Brier score (lower = better), 197 resolved predictions:
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
-Total AI predictions logged: 280
+Total AI predictions logged: 291
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | flb | PNC Championship: Team Langer wins | NO | 0.96 | - | 0.06 | open | - |
+| 2026-12-19 | ai | Oriol Roca Batalla wins Set 2 | NO | 0.21 | 0.69 | 0.80 | open | - |
+| 2026-12-19 | ai | Pendulum Rotten Tomatoes score? — Above 45 | NO | 0.31 | 0.60 | 0.70 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Korda wins | NO | 0.94 | - | 0.07 | open | - |
 | 2026-12-19 | flb | BYU wins | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Kuchar wins | NO | 0.95 | - | 0.06 | open | - |
@@ -67,6 +70,3 @@ Total AI predictions logged: 280
 | 2026-12-17 | ai | PNC Championship: Team Daly wins | NO | 0.85 | 0.07 | 0.16 | open | - |
 | 2026-12-17 | flb | Liam Paro wins | NO | 0.89 | - | 0.12 | open | - |
 | 2026-12-17 | flb | GTA VI · 50 million+ sold-in units before Jan 2027? — A | NO | 0.87 | - | 0.14 | open | - |
-| 2026-12-17 | flb | Will Howard Lutnick be out as Secretary of Commerce bef | NO | 0.88 | - | 0.12 | open | - |
-| 2026-12-16 | flb | Will Bitcoin exceed $60,000 before Jan 1, 2027? — Above | NO | 0.96 | - | 0.04 | open | - |
-| 2026-12-16 | flb | Francis Hogan wins | NO | 0.97 | - | 0.04 | open | - |
