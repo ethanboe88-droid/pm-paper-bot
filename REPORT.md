@@ -1,17 +1,17 @@
-# Prediction Market Paper Bot — 2026-12-19 02:37 UTC
+# Prediction Market Paper Bot — 2026-12-19 09:37 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-169.17** (ROI -12.3% on $1,370 risked)
-- Settled: 66 (won 24, 36%) | Open: 25 | Cash: $99,321.25 of $100,000
+- Realized P&L: **$-190.15** (ROI -13.7% on $1,391 risked)
+- Settled: 67 (won 24, 36%) | Open: 24 | Cash: $99,321.25 of $100,000
 - Kalshi fees paid: $78.20 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 12 | 0% | 10% | -100.0% |
-| 15–40c | 31 | 32% | 28% | +4.7% |
+| 15–40c | 32 | 31% | 28% | +1.4% |
 | 40–60c | 19 | 58% | 49% | +12.0% |
 | 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 1 | 100% | 81% | +23.3% |
@@ -19,8 +19,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 30 | Cash: $99,402.64 of $100,000
-- Kalshi fees paid: $11.36 (included in all P&L above)
+- Settled: 92 (won 86, 93%) | Open: 31 | Cash: $99,383.32 of $100,000
+- Kalshi fees paid: $11.54 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -28,10 +28,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 194 resolved predictions:
+Brier score (lower = better), 197 resolved predictions:
 
-- AI: **0.1658**
-- Market: **0.1378**
+- AI: **0.1664**
+- Market: **0.1382**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -39,8 +39,8 @@ Brier score (lower = better), 194 resolved predictions:
 | AI said | Count | Actually YES |
 |---|---|---|
 | 0–20% | 66 | 12% |
-| 20–40% | 49 | 22% |
-| 40–60% | 42 | 43% |
+| 20–40% | 50 | 22% |
+| 40–60% | 44 | 43% |
 | 60–80% | 19 | 47% |
 | 80–100% | 18 | 89% |
 
@@ -50,10 +50,11 @@ Total AI predictions logged: 280
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | flb | BYU wins | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Kuchar wins | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-18 | flb | Will Vladimir Putin visit the United States before Jan  | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | Will legislation designated as, or substantively servin | NO | 0.92 | - | 0.10 | open | - |
-| 2026-12-18 | ai | Will New England win the MLS Cup? | YES | 0.24 | 0.37 | 0.23 | open | - |
+| 2026-12-18 | ai | Will New England win the MLS Cup? | YES | 0.24 | 0.37 | 0.23 | lost | -20.98 |
 | 2026-12-18 | ai | How many launches will SpaceX have in 2026? — Above 142 | NO | 0.28 | 0.04 | 0.73 | open | - |
 | 2026-12-18 | ai | PNC Championship: Team Young wins | NO | 0.75 | 0.07 | 0.26 | open | - |
 | 2026-12-18 | flb | How many launches will SpaceX have in 2026? — Above 143 | NO | 0.96 | - | 0.04 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 280
 | 2026-12-16 | flb | Will Bitcoin exceed $60,000 before Jan 1, 2027? — Above | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Francis Hogan wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-16 | flb | Will Jensen Huang receive a presidential pardon before  | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-16 | flb | Will Mohammed bin Salman leave Crown Prince of Saudi Ar | NO | 0.97 | - | 0.04 | open | - |
