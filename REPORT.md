@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-19 22:31 UTC
+# Prediction Market Paper Bot — 2026-12-20 01:24 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -18,31 +18,31 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-11.31** (ROI -0.6% on $1,796 risked)
-- Settled: 92 (won 86, 93%) | Open: 34 | Cash: $99,324.29 of $100,000
-- Kalshi fees paid: $11.83 (included in all P&L above)
+- Realized P&L: **$-9.55** (ROI -0.5% on $1,816 risked)
+- Settled: 93 (won 87, 94%) | Open: 34 | Cash: $99,325.66 of $100,000
+- Kalshi fees paid: $11.93 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 92 | 93% | 94% | -0.6% |
+| 85–100c | 93 | 94% | 94% | -0.5% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 206 resolved predictions:
+Brier score (lower = better), 208 resolved predictions:
 
-- AI: **0.1688**
-- Market: **0.1414**
+- AI: **0.1673**
+- Market: **0.1402**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 67 | 12% |
+| 0–20% | 68 | 12% |
 | 20–40% | 54 | 24% |
 | 40–60% | 45 | 44% |
 | 60–80% | 22 | 50% |
-| 80–100% | 18 | 89% |
+| 80–100% | 19 | 89% |
 
 Total AI predictions logged: 291
 
@@ -50,6 +50,7 @@ Total AI predictions logged: 291
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-20 | flb | Julio Luna Avila wins | NO | 0.93 | - | 0.09 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Young wins | NO | 0.90 | - | 0.12 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Langer wins | NO | 0.96 | - | 0.06 | open | - |
 | 2026-12-19 | ai | Oriol Roca Batalla wins Set 2 | NO | 0.21 | 0.69 | 0.80 | lost | -21.06 |
@@ -69,4 +70,3 @@ Total AI predictions logged: 291
 | 2026-12-17 | flb | PNC Championship: Team Duval wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-17 | ai | Will Donald Trump's approval rating be below 36% during | NO | 0.59 | 0.30 | 0.42 | open | - |
 | 2026-12-17 | ai | PNC Championship: Team Daly wins | NO | 0.85 | 0.07 | 0.16 | open | - |
-| 2026-12-17 | flb | Liam Paro wins | NO | 0.89 | - | 0.12 | open | - |
