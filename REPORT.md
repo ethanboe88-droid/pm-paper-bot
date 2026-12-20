@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-20 18:48 UTC
+# Prediction Market Paper Bot — 2026-12-20 19:22 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-211.21** (ROI -15.0% on $1,412 risked)
-- Settled: 68 (won 24, 35%) | Open: 25 | Cash: $99,279.39 of $100,000
-- Kalshi fees paid: $80.27 (included in all P&L above)
+- Settled: 68 (won 24, 35%) | Open: 26 | Cash: $99,258.41 of $100,000
+- Kalshi fees paid: $81.33 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -44,12 +44,13 @@ Brier score (lower = better), 213 resolved predictions:
 | 60–80% | 23 | 52% |
 | 80–100% | 20 | 90% |
 
-Total AI predictions logged: 291
+Total AI predictions logged: 298
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-20 | ai | PNC Championship: Team Duval wins | NO | 0.24 | 0.27 | 0.78 | open | - |
 | 2026-12-20 | flb | PNC Championship: Team Singh wins | NO | 0.96 | - | 0.05 | open | - |
 | 2026-12-20 | flb | Julio Luna Avila wins | NO | 0.93 | - | 0.09 | won | 1.37 |
 | 2026-12-19 | flb | PNC Championship: Team Young wins | NO | 0.90 | - | 0.12 | open | - |
@@ -69,4 +70,3 @@ Total AI predictions logged: 291
 | 2026-12-18 | flb | Will Pete Hegseth be out as Secretary of Defense before | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-18 | flb | PNC Championship: Team Daly wins | NO | 0.88 | - | 0.12 | open | - |
 | 2026-12-17 | flb | PNC Championship: Team Duval wins | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-17 | ai | Will Donald Trump's approval rating be below 36% during | NO | 0.59 | 0.30 | 0.42 | open | - |
