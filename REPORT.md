@@ -1,49 +1,49 @@
-# Prediction Market Paper Bot — 2026-12-21 11:10 UTC
+# Prediction Market Paper Bot — 2026-12-21 20:26 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-222.80** (ROI -15.1% on $1,473 risked)
-- Settled: 71 (won 26, 37%) | Open: 23 | Cash: $99,307.41 of $100,000
+- Realized P&L: **$-224.88** (ROI -14.9% on $1,514 risked)
+- Settled: 73 (won 27, 37%) | Open: 21 | Cash: $99,346.41 of $100,000
 - Kalshi fees paid: $81.33 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 12 | 0% | 10% | -100.0% |
 | 15–40c | 34 | 29% | 28% | -4.6% |
-| 40–60c | 19 | 58% | 49% | +12.0% |
+| 40–60c | 21 | 57% | 48% | +10.4% |
 | 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 2 | 100% | 79% | +27.2% |
 | 85–100c | 1 | 100% | 86% | +16.4% |
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-14.19** (ROI -0.7% on $2,031 risked)
-- Settled: 104 (won 97, 93%) | Open: 25 | Cash: $99,498.14 of $100,000
-- Kalshi fees paid: $12.05 (included in all P&L above)
+- Realized P&L: **$-12.47** (ROI -0.6% on $2,070 risked)
+- Settled: 106 (won 99, 93%) | Open: 24 | Cash: $99,519.69 of $100,000
+- Kalshi fees paid: $12.10 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 104 | 93% | 94% | -0.7% |
+| 85–100c | 106 | 93% | 94% | -0.6% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 219 resolved predictions:
+Brier score (lower = better), 231 resolved predictions:
 
-- AI: **0.1632**
-- Market: **0.1352**
+- AI: **0.1642**
+- Market: **0.1371**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 73 | 11% |
-| 20–40% | 56 | 25% |
-| 40–60% | 45 | 44% |
-| 60–80% | 24 | 54% |
-| 80–100% | 21 | 90% |
+| 0–20% | 74 | 11% |
+| 20–40% | 60 | 23% |
+| 40–60% | 49 | 41% |
+| 60–80% | 25 | 56% |
+| 80–100% | 23 | 87% |
 
 Total AI predictions logged: 298
 
@@ -51,6 +51,7 @@ Total AI predictions logged: 298
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-21 | flb | Aaron Rodgers' next team before Jan 11, 2027: Green Bay | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-20 | ai | PNC Championship: Team Duval wins | NO | 0.24 | 0.27 | 0.78 | lost | -20.98 |
 | 2026-12-20 | flb | PNC Championship: Team Singh wins | NO | 0.96 | - | 0.05 | won | 0.74 |
@@ -70,4 +71,3 @@ Total AI predictions logged: 298
 | 2026-12-18 | flb | How many launches will SpaceX have in 2026? — Above 143 | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | PNC Championship: Team Stenson wins | NO | 0.88 | - | 0.12 | won | 2.47 |
 | 2026-12-18 | flb | Will Pete Hegseth be out as Secretary of Defense before | NO | 0.97 | - | 0.03 | open | - |
-| 2026-12-18 | flb | PNC Championship: Team Daly wins | NO | 0.88 | - | 0.12 | won | 2.47 |
