@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-21 02:38 UTC
+# Prediction Market Paper Bot — 2026-12-21 11:10 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-14.19** (ROI -0.7% on $2,031 risked)
-- Settled: 104 (won 97, 93%) | Open: 24 | Cash: $99,517.40 of $100,000
-- Kalshi fees paid: $11.99 (included in all P&L above)
+- Settled: 104 (won 97, 93%) | Open: 25 | Cash: $99,498.14 of $100,000
+- Kalshi fees paid: $12.05 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 298
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | flb | Aaron Rodgers' next team before Jan 11, 2027: Green Bay | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-20 | ai | PNC Championship: Team Duval wins | NO | 0.24 | 0.27 | 0.78 | lost | -20.98 |
 | 2026-12-20 | flb | PNC Championship: Team Singh wins | NO | 0.96 | - | 0.05 | won | 0.74 |
 | 2026-12-20 | flb | Julio Luna Avila wins | NO | 0.93 | - | 0.09 | won | 1.37 |
@@ -70,4 +71,3 @@ Total AI predictions logged: 298
 | 2026-12-18 | flb | PNC Championship: Team Stenson wins | NO | 0.88 | - | 0.12 | won | 2.47 |
 | 2026-12-18 | flb | Will Pete Hegseth be out as Secretary of Defense before | NO | 0.97 | - | 0.03 | open | - |
 | 2026-12-18 | flb | PNC Championship: Team Daly wins | NO | 0.88 | - | 0.12 | won | 2.47 |
-| 2026-12-17 | flb | PNC Championship: Team Duval wins | NO | 0.97 | - | 0.04 | lost | -19.45 |
