@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-22 02:23 UTC
+# Prediction Market Paper Bot — 2026-12-22 09:31 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-12.47** (ROI -0.6% on $2,070 risked)
-- Settled: 106 (won 99, 93%) | Open: 24 | Cash: $99,519.69 of $100,000
-- Kalshi fees paid: $12.10 (included in all P&L above)
+- Settled: 106 (won 99, 93%) | Open: 25 | Cash: $99,500.24 of $100,000
+- Kalshi fees paid: $12.15 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 305
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | flb | Dallas Mavericks (Tatum) wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-21 | flb | Aaron Rodgers' next team before Jan 11, 2027: Green Bay | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-20 | ai | PNC Championship: Team Duval wins | NO | 0.24 | 0.27 | 0.78 | lost | -20.98 |
@@ -70,4 +71,3 @@ Total AI predictions logged: 305
 | 2026-12-18 | ai | PNC Championship: Team Young wins | NO | 0.75 | 0.07 | 0.26 | won | 6.15 |
 | 2026-12-18 | flb | How many launches will SpaceX have in 2026? — Above 143 | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | PNC Championship: Team Stenson wins | NO | 0.88 | - | 0.12 | won | 2.47 |
-| 2026-12-18 | flb | Will Pete Hegseth be out as Secretary of Defense before | NO | 0.97 | - | 0.03 | open | - |
