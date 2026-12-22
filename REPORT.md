@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-22 17:13 UTC
+# Prediction Market Paper Bot — 2026-12-22 20:53 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-224.88** (ROI -14.9% on $1,514 risked)
-- Settled: 73 (won 27, 37%) | Open: 21 | Cash: $99,346.41 of $100,000
-- Kalshi fees paid: $81.33 (included in all P&L above)
+- Settled: 73 (won 27, 37%) | Open: 22 | Cash: $99,325.70 of $100,000
+- Kalshi fees paid: $82.32 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.92** (ROI -0.6% on $2,090 risked)
-- Settled: 107 (won 100, 93%) | Open: 25 | Cash: $99,500.81 of $100,000
-- Kalshi fees paid: $12.26 (included in all P&L above)
+- Settled: 107 (won 100, 93%) | Open: 26 | Cash: $99,481.36 of $100,000
+- Kalshi fees paid: $12.31 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -45,12 +45,14 @@ Brier score (lower = better), 231 resolved predictions:
 | 60–80% | 25 | 56% |
 | 80–100% | 23 | 87% |
 
-Total AI predictions logged: 305
+Total AI predictions logged: 311
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | flb | Narymane Benloucif Berche wins | NO | 0.97 | - | 0.04 | open | - |
+| 2026-12-22 | ai | New Orleans Pelicans (Mick) wins | NO | 0.29 | 0.20 | 0.71 | open | - |
 | 2026-12-22 | flb | Keshan Jacoby Koaly wins | NO | 0.92 | - | 0.09 | open | - |
 | 2026-12-22 | flb | Dallas Mavericks (Tatum) wins | NO | 0.97 | - | 0.04 | won | 0.55 |
 | 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
@@ -69,5 +71,3 @@ Total AI predictions logged: 305
 | 2026-12-18 | flb | Will legislation designated as, or substantively servin | NO | 0.92 | - | 0.10 | open | - |
 | 2026-12-18 | ai | Will New England win the MLS Cup? | YES | 0.24 | 0.37 | 0.23 | lost | -20.98 |
 | 2026-12-18 | ai | How many launches will SpaceX have in 2026? — Above 142 | NO | 0.28 | 0.04 | 0.73 | open | - |
-| 2026-12-18 | ai | PNC Championship: Team Young wins | NO | 0.75 | 0.07 | 0.26 | won | 6.15 |
-| 2026-12-18 | flb | How many launches will SpaceX have in 2026? — Above 143 | NO | 0.96 | - | 0.04 | open | - |
