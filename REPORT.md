@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-23 18:11 UTC
+# Prediction Market Paper Bot — 2026-12-23 20:44 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-208.23** (ROI -13.4% on $1,555 risked)
-- Settled: 75 (won 28, 37%) | Open: 20 | Cash: $99,383.70 of $100,000
-- Kalshi fees paid: $82.32 (included in all P&L above)
+- Settled: 75 (won 28, 37%) | Open: 21 | Cash: $99,362.91 of $100,000
+- Kalshi fees paid: $83.27 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.92** (ROI -0.6% on $2,090 risked)
-- Settled: 107 (won 100, 93%) | Open: 28 | Cash: $99,442.28 of $100,000
-- Kalshi fees paid: $12.46 (included in all P&L above)
+- Settled: 107 (won 100, 93%) | Open: 29 | Cash: $99,422.83 of $100,000
+- Kalshi fees paid: $12.51 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -45,12 +45,14 @@ Brier score (lower = better), 233 resolved predictions:
 | 60–80% | 25 | 56% |
 | 80–100% | 23 | 87% |
 
-Total AI predictions logged: 311
+Total AI predictions logged: 314
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | flb | Las Vegas Pro Basketball expansion franchise price abov | NO | 0.97 | - | 0.04 | open | - |
+| 2026-12-23 | ai | New Orleans Pelicans (Mick) wins | NO | 0.32 | 0.50 | 0.70 | open | - |
 | 2026-12-23 | flb | Espanyol wins | NO | 0.93 | - | 0.07 | open | - |
 | 2026-12-22 | flb | Helene Connart wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-22 | flb | Narymane Benloucif Berche wins | NO | 0.97 | - | 0.04 | open | - |
@@ -69,5 +71,3 @@ Total AI predictions logged: 311
 | 2026-12-19 | flb | PNC Championship: Team Korda wins | NO | 0.94 | - | 0.07 | won | 1.17 |
 | 2026-12-19 | flb | BYU wins | NO | 0.87 | - | 0.14 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Kuchar wins | NO | 0.95 | - | 0.06 | won | 0.98 |
-| 2026-12-18 | flb | Will Vladimir Putin visit the United States before Jan  | NO | 0.96 | - | 0.04 | open | - |
-| 2026-12-18 | flb | Will legislation designated as, or substantively servin | NO | 0.92 | - | 0.10 | open | - |
