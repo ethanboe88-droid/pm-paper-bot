@@ -1,17 +1,17 @@
-# Prediction Market Paper Bot — 2026-12-23 20:44 UTC
+# Prediction Market Paper Bot — 2026-12-23 23:29 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-208.23** (ROI -13.4% on $1,555 risked)
-- Settled: 75 (won 28, 37%) | Open: 21 | Cash: $99,362.91 of $100,000
+- Realized P&L: **$-229.02** (ROI -14.5% on $1,576 risked)
+- Settled: 76 (won 28, 37%) | Open: 20 | Cash: $99,362.91 of $100,000
 - Kalshi fees paid: $83.27 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 12 | 0% | 10% | -100.0% |
-| 15–40c | 36 | 31% | 28% | -2.1% |
+| 15–40c | 37 | 30% | 28% | -4.8% |
 | 40–60c | 21 | 57% | 48% | +10.4% |
 | 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 2 | 100% | 79% | +27.2% |
@@ -29,10 +29,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 233 resolved predictions:
+Brier score (lower = better), 234 resolved predictions:
 
-- AI: **0.1666**
-- Market: **0.1382**
+- AI: **0.1670**
+- Market: **0.1380**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -41,7 +41,7 @@ Brier score (lower = better), 233 resolved predictions:
 |---|---|---|
 | 0–20% | 74 | 11% |
 | 20–40% | 61 | 25% |
-| 40–60% | 50 | 42% |
+| 40–60% | 51 | 43% |
 | 60–80% | 25 | 56% |
 | 80–100% | 23 | 87% |
 
@@ -52,7 +52,7 @@ Total AI predictions logged: 314
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-23 | flb | Las Vegas Pro Basketball expansion franchise price abov | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-23 | ai | New Orleans Pelicans (Mick) wins | NO | 0.32 | 0.50 | 0.70 | open | - |
+| 2026-12-23 | ai | New Orleans Pelicans (Mick) wins | NO | 0.32 | 0.50 | 0.70 | lost | -20.79 |
 | 2026-12-23 | flb | Espanyol wins | NO | 0.93 | - | 0.07 | open | - |
 | 2026-12-22 | flb | Helene Connart wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-22 | flb | Narymane Benloucif Berche wins | NO | 0.97 | - | 0.04 | open | - |
