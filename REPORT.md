@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-23 02:53 UTC
+# Prediction Market Paper Bot — 2026-12-23 10:51 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.92** (ROI -0.6% on $2,090 risked)
-- Settled: 107 (won 100, 93%) | Open: 27 | Cash: $99,461.91 of $100,000
-- Kalshi fees paid: $12.36 (included in all P&L above)
+- Settled: 107 (won 100, 93%) | Open: 28 | Cash: $99,442.28 of $100,000
+- Kalshi fees paid: $12.46 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 311
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | flb | Espanyol wins | NO | 0.93 | - | 0.07 | open | - |
 | 2026-12-22 | flb | Helene Connart wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-22 | flb | Narymane Benloucif Berche wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-22 | ai | New Orleans Pelicans (Mick) wins | NO | 0.29 | 0.20 | 0.71 | lost | -20.71 |
@@ -70,4 +71,3 @@ Total AI predictions logged: 311
 | 2026-12-19 | flb | PNC Championship: Team Kuchar wins | NO | 0.95 | - | 0.06 | won | 0.98 |
 | 2026-12-18 | flb | Will Vladimir Putin visit the United States before Jan  | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-18 | flb | Will legislation designated as, or substantively servin | NO | 0.92 | - | 0.10 | open | - |
-| 2026-12-18 | ai | Will New England win the MLS Cup? | YES | 0.24 | 0.37 | 0.23 | lost | -20.98 |
