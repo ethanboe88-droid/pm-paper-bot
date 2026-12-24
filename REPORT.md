@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-24 11:55 UTC
+# Prediction Market Paper Bot — 2026-12-24 19:13 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,27 +19,27 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-11.92** (ROI -0.6% on $2,090 risked)
-- Settled: 107 (won 100, 93%) | Open: 31 | Cash: $99,383.17 of $100,000
-- Kalshi fees paid: $12.69 (included in all P&L above)
+- Realized P&L: **$-8.63** (ROI -0.4% on $2,149 risked)
+- Settled: 110 (won 103, 94%) | Open: 29 | Cash: $99,425.91 of $100,000
+- Kalshi fees paid: $12.75 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 107 | 93% | 94% | -0.6% |
+| 85–100c | 110 | 94% | 94% | -0.4% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 234 resolved predictions:
+Brier score (lower = better), 236 resolved predictions:
 
-- AI: **0.1670**
-- Market: **0.1380**
+- AI: **0.1657**
+- Market: **0.1370**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 74 | 11% |
+| 0–20% | 76 | 11% |
 | 20–40% | 61 | 25% |
 | 40–60% | 51 | 43% |
 | 60–80% | 25 | 56% |
@@ -51,15 +51,16 @@ Total AI predictions logged: 314
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-24 | flb | Noah Villaverde wins | NO | 0.94 | - | 0.07 | open | - |
+| 2026-12-24 | flb | Will Jake Paul win the Jake Paul vs. Cedric Doumbe Boxi | NO | 0.96 | - | 0.06 | open | - |
+| 2026-12-24 | flb | Noah Villaverde wins | NO | 0.94 | - | 0.07 | won | 1.17 |
 | 2026-12-24 | flb | Craig Morgan wins | NO | 0.94 | - | 0.07 | open | - |
 | 2026-12-23 | flb | Las Vegas Pro Basketball expansion franchise price abov | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-23 | ai | New Orleans Pelicans (Mick) wins | NO | 0.32 | 0.50 | 0.70 | lost | -20.79 |
 | 2026-12-23 | flb | Espanyol wins | NO | 0.93 | - | 0.07 | open | - |
-| 2026-12-22 | flb | Helene Connart wins | NO | 0.97 | - | 0.04 | open | - |
+| 2026-12-22 | flb | Helene Connart wins | NO | 0.97 | - | 0.04 | won | 0.55 |
 | 2026-12-22 | flb | Narymane Benloucif Berche wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-22 | ai | New Orleans Pelicans (Mick) wins | NO | 0.29 | 0.20 | 0.71 | lost | -20.71 |
-| 2026-12-22 | flb | Keshan Jacoby Koaly wins | NO | 0.92 | - | 0.09 | open | - |
+| 2026-12-22 | flb | Keshan Jacoby Koaly wins | NO | 0.92 | - | 0.09 | won | 1.57 |
 | 2026-12-22 | flb | Dallas Mavericks (Tatum) wins | NO | 0.97 | - | 0.04 | won | 0.55 |
 | 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-21 | flb | Aaron Rodgers' next team before Jan 11, 2027: Green Bay | NO | 0.96 | - | 0.04 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 314
 | 2026-12-19 | flb | PNC Championship: Team Langer wins | NO | 0.96 | - | 0.06 | won | 0.74 |
 | 2026-12-19 | ai | Oriol Roca Batalla wins Set 2 | NO | 0.21 | 0.69 | 0.80 | lost | -21.06 |
 | 2026-12-19 | ai | Pendulum Rotten Tomatoes score? — Above 45 | NO | 0.31 | 0.60 | 0.70 | open | - |
-| 2026-12-19 | flb | PNC Championship: Team Korda wins | NO | 0.94 | - | 0.07 | won | 1.17 |
