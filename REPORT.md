@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-23 23:29 UTC
+# Prediction Market Paper Bot — 2026-12-24 03:41 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-11.92** (ROI -0.6% on $2,090 risked)
-- Settled: 107 (won 100, 93%) | Open: 29 | Cash: $99,422.83 of $100,000
-- Kalshi fees paid: $12.51 (included in all P&L above)
+- Settled: 107 (won 100, 93%) | Open: 30 | Cash: $99,403.00 of $100,000
+- Kalshi fees paid: $12.60 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 314
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | flb | Craig Morgan wins | NO | 0.94 | - | 0.07 | open | - |
 | 2026-12-23 | flb | Las Vegas Pro Basketball expansion franchise price abov | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-23 | ai | New Orleans Pelicans (Mick) wins | NO | 0.32 | 0.50 | 0.70 | lost | -20.79 |
 | 2026-12-23 | flb | Espanyol wins | NO | 0.93 | - | 0.07 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 314
 | 2026-12-19 | ai | Pendulum Rotten Tomatoes score? — Above 45 | NO | 0.31 | 0.60 | 0.70 | open | - |
 | 2026-12-19 | flb | PNC Championship: Team Korda wins | NO | 0.94 | - | 0.07 | won | 1.17 |
 | 2026-12-19 | flb | BYU wins | NO | 0.87 | - | 0.14 | open | - |
-| 2026-12-19 | flb | PNC Championship: Team Kuchar wins | NO | 0.95 | - | 0.06 | won | 0.98 |
