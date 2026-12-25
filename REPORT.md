@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-24 23:45 UTC
+# Prediction Market Paper Bot — 2026-12-25 06:55 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-5.19** (ROI -0.2% on $2,227 risked)
-- Settled: 114 (won 107, 94%) | Open: 27 | Cash: $99,467.95 of $100,000
-- Kalshi fees paid: $12.96 (included in all P&L above)
+- Settled: 114 (won 107, 94%) | Open: 28 | Cash: $99,448.71 of $100,000
+- Kalshi fees paid: $13.09 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 321
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Errol Zimmerman wins | NO | 0.95 | - | 0.06 | won | 0.98 |
 | 2026-12-24 | ai | Will CPI Core rise more than 0.1% in December? — Above  | YES | 0.63 | 0.80 | 0.62 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 321
 | 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-21 | flb | Aaron Rodgers' next team before Jan 11, 2027: Green Bay | NO | 0.96 | - | 0.04 | open | - |
 | 2026-12-20 | ai | PNC Championship: Team Duval wins | NO | 0.24 | 0.27 | 0.78 | lost | -20.98 |
-| 2026-12-20 | flb | PNC Championship: Team Singh wins | NO | 0.96 | - | 0.05 | won | 0.74 |
