@@ -1,18 +1,18 @@
-# Prediction Market Paper Bot — 2026-12-27 19:49 UTC
+# Prediction Market Paper Bot — 2026-12-27 23:14 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-213.61** (ROI -13.0% on $1,638 risked)
-- Settled: 79 (won 30, 38%) | Open: 21 | Cash: $99,357.52 of $100,000
+- Realized P&L: **$-234.18** (ROI -14.1% on $1,658 risked)
+- Settled: 80 (won 30, 38%) | Open: 20 | Cash: $99,357.52 of $100,000
 - Kalshi fees paid: $86.67 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 13 | 0% | 10% | -100.0% |
 | 15–40c | 38 | 32% | 28% | -0.7% |
-| 40–60c | 21 | 57% | 48% | +10.4% |
+| 40–60c | 22 | 55% | 48% | +5.3% |
 | 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 3 | 100% | 79% | +26.8% |
 | 85–100c | 1 | 100% | 86% | +16.4% |
@@ -29,10 +29,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 244 resolved predictions:
+Brier score (lower = better), 245 resolved predictions:
 
-- AI: **0.1667**
-- Market: **0.1393**
+- AI: **0.1673**
+- Market: **0.1395**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -41,7 +41,7 @@ Brier score (lower = better), 244 resolved predictions:
 |---|---|---|
 | 0–20% | 78 | 10% |
 | 20–40% | 63 | 25% |
-| 40–60% | 53 | 42% |
+| 40–60% | 54 | 43% |
 | 60–80% | 27 | 56% |
 | 80–100% | 23 | 87% |
 
@@ -51,7 +51,7 @@ Total AI predictions logged: 325
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | open | - |
+| 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | lost | -20.57 |
 | 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Errol Zimmerman wins | NO | 0.95 | - | 0.06 | won | 0.98 |
