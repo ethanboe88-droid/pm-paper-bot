@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-27 19:07 UTC
+# Prediction Market Paper Bot — 2026-12-27 19:49 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-213.61** (ROI -13.0% on $1,638 risked)
-- Settled: 79 (won 30, 38%) | Open: 20 | Cash: $99,378.09 of $100,000
-- Kalshi fees paid: $85.90 (included in all P&L above)
+- Settled: 79 (won 30, 38%) | Open: 21 | Cash: $99,357.52 of $100,000
+- Kalshi fees paid: $86.67 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -45,12 +45,13 @@ Brier score (lower = better), 244 resolved predictions:
 | 60–80% | 27 | 56% |
 | 80–100% | 23 | 87% |
 
-Total AI predictions logged: 323
+Total AI predictions logged: 325
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | open | - |
 | 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Errol Zimmerman wins | NO | 0.95 | - | 0.06 | won | 0.98 |
@@ -70,4 +71,3 @@ Total AI predictions logged: 323
 | 2026-12-22 | flb | Dallas Mavericks (Tatum) wins | NO | 0.97 | - | 0.04 | won | 0.55 |
 | 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-21 | flb | Aaron Rodgers' next team before Jan 11, 2027: Green Bay | NO | 0.96 | - | 0.04 | open | - |
-| 2026-12-20 | ai | PNC Championship: Team Duval wins | NO | 0.24 | 0.27 | 0.78 | lost | -20.98 |
