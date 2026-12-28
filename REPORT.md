@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-27 23:14 UTC
+# Prediction Market Paper Bot — 2026-12-28 03:16 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-4.64** (ROI -0.2% on $2,247 risked)
-- Settled: 115 (won 108, 94%) | Open: 27 | Cash: $99,468.71 of $100,000
-- Kalshi fees paid: $13.09 (included in all P&L above)
+- Settled: 115 (won 108, 94%) | Open: 28 | Cash: $99,448.69 of $100,000
+- Kalshi fees paid: $13.16 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -29,17 +29,17 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 245 resolved predictions:
+Brier score (lower = better), 246 resolved predictions:
 
-- AI: **0.1673**
-- Market: **0.1395**
+- AI: **0.1666**
+- Market: **0.1390**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 78 | 10% |
+| 0–20% | 79 | 10% |
 | 20–40% | 63 | 25% |
 | 40–60% | 54 | 43% |
 | 60–80% | 27 | 56% |
@@ -51,6 +51,7 @@ Total AI predictions logged: 325
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-28 | flb | Will Frank Ocean release a new song 2026? | NO | 0.95 | - | 0.07 | open | - |
 | 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | lost | -20.57 |
 | 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 325
 | 2026-12-22 | flb | Keshan Jacoby Koaly wins | NO | 0.92 | - | 0.09 | won | 1.57 |
 | 2026-12-22 | flb | Dallas Mavericks (Tatum) wins | NO | 0.97 | - | 0.04 | won | 0.55 |
 | 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
-| 2026-12-21 | flb | Aaron Rodgers' next team before Jan 11, 2027: Green Bay | NO | 0.96 | - | 0.04 | open | - |
