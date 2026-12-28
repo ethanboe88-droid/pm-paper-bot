@@ -1,17 +1,17 @@
-# Prediction Market Paper Bot — 2026-12-28 12:23 UTC
+# Prediction Market Paper Bot — 2026-12-28 22:57 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-234.18** (ROI -14.1% on $1,658 risked)
-- Settled: 80 (won 30, 38%) | Open: 20 | Cash: $99,357.52 of $100,000
+- Realized P&L: **$-276.03** (ROI -16.2% on $1,700 risked)
+- Settled: 82 (won 30, 37%) | Open: 18 | Cash: $99,357.52 of $100,000
 - Kalshi fees paid: $86.67 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 13 | 0% | 10% | -100.0% |
-| 15–40c | 38 | 32% | 28% | -0.7% |
+| 15–40c | 40 | 30% | 28% | -5.7% |
 | 40–60c | 22 | 55% | 48% | +5.3% |
 | 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 3 | 100% | 79% | +26.8% |
@@ -29,10 +29,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 246 resolved predictions:
+Brier score (lower = better), 250 resolved predictions:
 
-- AI: **0.1666**
-- Market: **0.1390**
+- AI: **0.1672**
+- Market: **0.1386**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -40,8 +40,8 @@ Brier score (lower = better), 246 resolved predictions:
 | AI said | Count | Actually YES |
 |---|---|---|
 | 0–20% | 79 | 10% |
-| 20–40% | 63 | 25% |
-| 40–60% | 54 | 43% |
+| 20–40% | 64 | 25% |
+| 40–60% | 57 | 40% |
 | 60–80% | 27 | 56% |
 | 80–100% | 23 | 87% |
 
