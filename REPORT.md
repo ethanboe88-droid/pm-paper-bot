@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-28 03:16 UTC
+# Prediction Market Paper Bot — 2026-12-28 12:23 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-4.64** (ROI -0.2% on $2,247 risked)
-- Settled: 115 (won 108, 94%) | Open: 28 | Cash: $99,448.69 of $100,000
-- Kalshi fees paid: $13.16 (included in all P&L above)
+- Settled: 115 (won 108, 94%) | Open: 29 | Cash: $99,429.45 of $100,000
+- Kalshi fees paid: $13.29 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 325
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-28 | flb | Will CPI rise more than 0.0% in December 2026? — Above  | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-28 | flb | Will Frank Ocean release a new song 2026? | NO | 0.95 | - | 0.07 | open | - |
 | 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | lost | -20.57 |
 | 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 325
 | 2026-12-22 | ai | New Orleans Pelicans (Mick) wins | NO | 0.29 | 0.20 | 0.71 | lost | -20.71 |
 | 2026-12-22 | flb | Keshan Jacoby Koaly wins | NO | 0.92 | - | 0.09 | won | 1.57 |
 | 2026-12-22 | flb | Dallas Mavericks (Tatum) wins | NO | 0.97 | - | 0.04 | won | 0.55 |
-| 2026-12-21 | flb | Getafe wins | NO | 0.97 | - | 0.04 | open | - |
