@@ -246,3 +246,4 @@ KXCPI-26DEC-T0.0-flb-1798460637,flb,2026-12-28T12:23:57+00:00,KXCPI-26DEC-T0.0,W
 KXRT-CHI-60-1798503177,ai,2026-12-29T00:12:57+00:00,KXRT-CHI-60,Children of Blood and Bone Rotten Tomatoes score? — Above 60,YES,0.38,52,19.76,0.86,0.58,0.375,0.2,open,,,
 KXNFLWINS-27SF-15-1798503223,ai,2026-12-29T00:13:43+00:00,KXNFLWINS-27SF-15,Will the San Francisco pro football team win at least 15 games this season? — 15+ wins,NO,0.24,83,19.92,1.06,0.48,0.765,0.28,open,,,
 KXRT-ART-91-flb-1798520150,flb,2026-12-29T04:55:50+00:00,KXRT-ART-91,Artificial Rotten Tomatoes score? — Above 91,NO,0.95,21,19.95,0.07,,0.06,,open,,,
+KXRT-CHI-80-flb-1798552573,flb,2026-12-29T13:56:13+00:00,KXRT-CHI-80,Children of Blood and Bone Rotten Tomatoes score? — Above 80,NO,0.95,21,19.95,0.07,,0.055,,open,,,
