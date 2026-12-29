@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-28 22:57 UTC
+# Prediction Market Paper Bot — 2026-12-29 00:13 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-276.03** (ROI -16.2% on $1,700 risked)
-- Settled: 82 (won 30, 37%) | Open: 18 | Cash: $99,357.52 of $100,000
-- Kalshi fees paid: $86.67 (included in all P&L above)
+- Settled: 82 (won 30, 37%) | Open: 20 | Cash: $99,315.92 of $100,000
+- Kalshi fees paid: $88.59 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -45,12 +45,14 @@ Brier score (lower = better), 250 resolved predictions:
 | 60–80% | 27 | 56% |
 | 80–100% | 23 | 87% |
 
-Total AI predictions logged: 325
+Total AI predictions logged: 328
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-29 | ai | Will the San Francisco pro football team win at least 1 | NO | 0.24 | 0.48 | 0.77 | open | - |
+| 2026-12-29 | ai | Children of Blood and Bone Rotten Tomatoes score? — Abo | YES | 0.38 | 0.58 | 0.38 | open | - |
 | 2026-12-28 | flb | Will CPI rise more than 0.0% in December 2026? — Above  | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-28 | flb | Will Frank Ocean release a new song 2026? | NO | 0.95 | - | 0.07 | open | - |
 | 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | lost | -20.57 |
@@ -69,5 +71,3 @@ Total AI predictions logged: 325
 | 2026-12-22 | flb | Helene Connart wins | NO | 0.97 | - | 0.04 | won | 0.55 |
 | 2026-12-22 | flb | Narymane Benloucif Berche wins | NO | 0.97 | - | 0.04 | won | 0.55 |
 | 2026-12-22 | ai | New Orleans Pelicans (Mick) wins | NO | 0.29 | 0.20 | 0.71 | lost | -20.71 |
-| 2026-12-22 | flb | Keshan Jacoby Koaly wins | NO | 0.92 | - | 0.09 | won | 1.57 |
-| 2026-12-22 | flb | Dallas Mavericks (Tatum) wins | NO | 0.97 | - | 0.04 | won | 0.55 |
