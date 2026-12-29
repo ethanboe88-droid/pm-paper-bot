@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-29 21:30 UTC
+# Prediction Market Paper Bot — 2026-12-29 21:51 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-4.64** (ROI -0.2% on $2,247 risked)
-- Settled: 115 (won 108, 94%) | Open: 32 | Cash: $99,369.58 of $100,000
-- Kalshi fees paid: $13.52 (included in all P&L above)
+- Settled: 115 (won 108, 94%) | Open: 33 | Cash: $99,350.13 of $100,000
+- Kalshi fees paid: $13.57 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -45,12 +45,13 @@ Brier score (lower = better), 250 resolved predictions:
 | 60–80% | 27 | 56% |
 | 80–100% | 23 | 87% |
 
-Total AI predictions logged: 328
+Total AI predictions logged: 331
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-29 | flb | Will Jacksonville be the AFC 1 Seed? | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-29 | flb | Aaron Rodgers' next team before Jan 11, 2027: New York  | NO | 0.94 | - | 0.07 | open | - |
 | 2026-12-29 | flb | Children of Blood and Bone Rotten Tomatoes score? — Abo | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-29 | flb | Artificial Rotten Tomatoes score? — Above 91 | NO | 0.95 | - | 0.06 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 328
 | 2026-12-24 | flb | Craig Morgan wins | NO | 0.94 | - | 0.07 | won | 1.17 |
 | 2026-12-23 | flb | Las Vegas Pro Basketball expansion franchise price abov | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-23 | ai | New Orleans Pelicans (Mick) wins | NO | 0.32 | 0.50 | 0.70 | lost | -20.79 |
-| 2026-12-23 | flb | Espanyol wins | NO | 0.93 | - | 0.07 | open | - |
