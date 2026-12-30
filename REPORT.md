@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2026-12-30 09:51 UTC
+# Prediction Market Paper Bot — 2026-12-30 17:59 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-4.64** (ROI -0.2% on $2,247 risked)
-- Settled: 115 (won 108, 94%) | Open: 34 | Cash: $99,330.19 of $100,000
-- Kalshi fees paid: $13.71 (included in all P&L above)
+- Settled: 115 (won 108, 94%) | Open: 35 | Cash: $99,310.95 of $100,000
+- Kalshi fees paid: $13.84 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 331
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-30 | flb | Jean Carlos Vargas wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 80 | NO | 0.90 | - | 0.10 | open | - |
 | 2026-12-29 | flb | Will Jacksonville be the AFC 1 Seed? | NO | 0.97 | - | 0.04 | open | - |
 | 2026-12-29 | flb | Aaron Rodgers' next team before Jan 11, 2027: New York  | NO | 0.94 | - | 0.07 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 331
 | 2026-12-24 | flb | Will Jake Paul win the Jake Paul vs. Cedric Doumbe Boxi | NO | 0.96 | - | 0.06 | won | 0.74 |
 | 2026-12-24 | flb | Noah Villaverde wins | NO | 0.94 | - | 0.07 | won | 1.17 |
 | 2026-12-24 | flb | Craig Morgan wins | NO | 0.94 | - | 0.07 | won | 1.17 |
-| 2026-12-23 | flb | Las Vegas Pro Basketball expansion franchise price abov | NO | 0.97 | - | 0.04 | open | - |
