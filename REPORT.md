@@ -1,12 +1,12 @@
-# Prediction Market Paper Bot — 2026-12-30 17:59 UTC
+# Prediction Market Paper Bot — 2026-12-30 21:27 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
 - Realized P&L: **$-276.03** (ROI -16.2% on $1,700 risked)
-- Settled: 82 (won 30, 37%) | Open: 20 | Cash: $99,315.92 of $100,000
-- Kalshi fees paid: $88.59 (included in all P&L above)
+- Settled: 82 (won 30, 37%) | Open: 23 | Cash: $99,253.07 of $100,000
+- Kalshi fees paid: $91.85 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$-4.64** (ROI -0.2% on $2,247 risked)
-- Settled: 115 (won 108, 94%) | Open: 35 | Cash: $99,310.95 of $100,000
-- Kalshi fees paid: $13.84 (included in all P&L above)
+- Settled: 115 (won 108, 94%) | Open: 36 | Cash: $99,290.93 of $100,000
+- Kalshi fees paid: $13.91 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -45,12 +45,16 @@ Brier score (lower = better), 250 resolved predictions:
 | 60–80% | 27 | 56% |
 | 80–100% | 23 | 87% |
 
-Total AI predictions logged: 331
+Total AI predictions logged: 337
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 85 | NO | 0.95 | - | 0.06 | open | - |
+| 2026-12-30 | ai | Will the Tennessee pro football team win at least 4 gam | NO | 0.42 | 0.47 | 0.58 | open | - |
+| 2026-12-30 | ai | The Beekeeper 2 Rotten Tomatoes score? — Above 45 | NO | 0.15 | 0.76 | 0.85 | open | - |
+| 2026-12-30 | ai | Jean Carlos Vargas wins | YES | 0.10 | 0.29 | 0.10 | open | - |
 | 2026-12-30 | flb | Jean Carlos Vargas wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 80 | NO | 0.90 | - | 0.10 | open | - |
 | 2026-12-29 | flb | Will Jacksonville be the AFC 1 Seed? | NO | 0.97 | - | 0.04 | open | - |
@@ -67,7 +71,3 @@ Total AI predictions logged: 331
 | 2026-12-24 | flb | Errol Zimmerman wins | NO | 0.95 | - | 0.06 | won | 0.98 |
 | 2026-12-24 | ai | Will CPI Core rise more than 0.1% in December? — Above  | YES | 0.63 | 0.80 | 0.62 | open | - |
 | 2026-12-24 | ai | New Orleans Pelicans (Tatum) wins | NO | 0.38 | 0.45 | 0.64 | won | 31.38 |
-| 2026-12-24 | ai | Errol Zimmerman wins | YES | 0.10 | 0.22 | 0.10 | lost | -21.16 |
-| 2026-12-24 | flb | Will Jake Paul win the Jake Paul vs. Cedric Doumbe Boxi | NO | 0.96 | - | 0.06 | won | 0.74 |
-| 2026-12-24 | flb | Noah Villaverde wins | NO | 0.94 | - | 0.07 | won | 1.17 |
-| 2026-12-24 | flb | Craig Morgan wins | NO | 0.94 | - | 0.07 | won | 1.17 |
