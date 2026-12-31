@@ -1,18 +1,18 @@
-# Prediction Market Paper Bot — 2026-12-31 15:43 UTC
+# Prediction Market Paper Bot — 2026-12-31 21:25 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-334.03** (ROI -18.7% on $1,782 risked)
-- Settled: 86 (won 31, 36%) | Open: 19 | Cash: $99,277.07 of $100,000
-- Kalshi fees paid: $91.85 (included in all P&L above)
+- Realized P&L: **$-354.59** (ROI -19.7% on $1,803 risked)
+- Settled: 87 (won 31, 36%) | Open: 19 | Cash: $99,256.02 of $100,000
+- Kalshi fees paid: $93.01 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 14 | 0% | 10% | -100.0% |
 | 15–40c | 41 | 29% | 28% | -8.0% |
-| 40–60c | 23 | 52% | 49% | +0.7% |
+| 40–60c | 24 | 50% | 49% | -3.5% |
 | 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 4 | 100% | 79% | +26.0% |
 | 85–100c | 1 | 100% | 86% | +16.4% |
@@ -29,28 +29,29 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 255 resolved predictions:
+Brier score (lower = better), 257 resolved predictions:
 
-- AI: **0.1700**
-- Market: **0.1403**
+- AI: **0.1704**
+- Market: **0.1405**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 80 | 10% |
-| 20–40% | 65 | 25% |
+| 0–20% | 81 | 10% |
+| 20–40% | 66 | 26% |
 | 40–60% | 58 | 40% |
 | 60–80% | 28 | 54% |
 | 80–100% | 24 | 83% |
 
-Total AI predictions logged: 337
+Total AI predictions logged: 340
 
 ## Last 20 trades
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-31 | ai | United States (Alicia) wins | NO | 0.17 | 0.41 | 0.83 | open | - |
 | 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 85 | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-30 | ai | Will the Tennessee pro football team win at least 4 gam | NO | 0.42 | 0.47 | 0.58 | open | - |
 | 2026-12-30 | ai | The Beekeeper 2 Rotten Tomatoes score? — Above 45 | NO | 0.15 | 0.76 | 0.85 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 337
 | 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Errol Zimmerman wins | NO | 0.95 | - | 0.06 | won | 0.98 |
 | 2026-12-24 | ai | Will CPI Core rise more than 0.1% in December? — Above  | YES | 0.63 | 0.80 | 0.62 | open | - |
-| 2026-12-24 | ai | New Orleans Pelicans (Tatum) wins | NO | 0.38 | 0.45 | 0.64 | won | 31.38 |
