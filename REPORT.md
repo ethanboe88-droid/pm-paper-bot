@@ -1,17 +1,17 @@
-# Prediction Market Paper Bot — 2026-12-31 21:25 UTC
+# Prediction Market Paper Bot — 2026-12-31 22:11 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-354.59** (ROI -19.7% on $1,803 risked)
-- Settled: 87 (won 31, 36%) | Open: 19 | Cash: $99,256.02 of $100,000
+- Realized P&L: **$-375.64** (ROI -20.6% on $1,824 risked)
+- Settled: 88 (won 31, 35%) | Open: 18 | Cash: $99,256.02 of $100,000
 - Kalshi fees paid: $93.01 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
 | 0–15c | 14 | 0% | 10% | -100.0% |
-| 15–40c | 41 | 29% | 28% | -8.0% |
+| 15–40c | 42 | 29% | 28% | -10.2% |
 | 40–60c | 24 | 50% | 49% | -3.5% |
 | 60–75c | 3 | 67% | 64% | +5.8% |
 | 75–85c | 4 | 100% | 79% | +26.0% |
@@ -29,19 +29,19 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 257 resolved predictions:
+Brier score (lower = better), 259 resolved predictions:
 
 - AI: **0.1704**
-- Market: **0.1405**
+- Market: **0.1396**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 81 | 10% |
+| 0–20% | 82 | 10% |
 | 20–40% | 66 | 26% |
-| 40–60% | 58 | 40% |
+| 40–60% | 59 | 41% |
 | 60–80% | 28 | 54% |
 | 80–100% | 24 | 83% |
 
@@ -51,7 +51,7 @@ Total AI predictions logged: 340
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-31 | ai | United States (Alicia) wins | NO | 0.17 | 0.41 | 0.83 | open | - |
+| 2026-12-31 | ai | United States (Alicia) wins | NO | 0.17 | 0.41 | 0.83 | lost | -21.05 |
 | 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 85 | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-30 | ai | Will the Tennessee pro football team win at least 4 gam | NO | 0.42 | 0.47 | 0.58 | open | - |
 | 2026-12-30 | ai | The Beekeeper 2 Rotten Tomatoes score? — Above 45 | NO | 0.15 | 0.76 | 0.85 | open | - |
