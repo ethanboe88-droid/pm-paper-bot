@@ -1,49 +1,49 @@
-# Prediction Market Paper Bot — 2027-01-01 03:12 UTC
+# Prediction Market Paper Bot — 2027-01-01 11:48 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
 ## Strategy 1: AI forecasts
 
-- Realized P&L: **$-375.64** (ROI -20.6% on $1,824 risked)
-- Settled: 88 (won 31, 35%) | Open: 18 | Cash: $99,256.02 of $100,000
+- Realized P&L: **$-291.00** (ROI -14.5% on $2,006 risked)
+- Settled: 97 (won 39, 40%) | Open: 9 | Cash: $99,523.02 of $100,000
 - Kalshi fees paid: $93.01 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 0–15c | 14 | 0% | 10% | -100.0% |
-| 15–40c | 42 | 29% | 28% | -10.2% |
-| 40–60c | 24 | 50% | 49% | -3.5% |
-| 60–75c | 3 | 67% | 64% | +5.8% |
-| 75–85c | 4 | 100% | 79% | +26.0% |
+| 0–15c | 15 | 0% | 10% | -100.0% |
+| 15–40c | 43 | 30% | 28% | -4.4% |
+| 40–60c | 25 | 52% | 49% | -0.8% |
+| 60–75c | 6 | 83% | 65% | +28.4% |
+| 75–85c | 7 | 100% | 81% | +23.4% |
 | 85–100c | 1 | 100% | 86% | +16.4% |
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$-2.88** (ROI -0.1% on $2,266 risked)
-- Settled: 116 (won 109, 94%) | Open: 35 | Cash: $99,311.93 of $100,000
+- Realized P&L: **$+23.59** (ROI +0.9% on $2,636 risked)
+- Settled: 135 (won 128, 95%) | Open: 16 | Cash: $99,708.93 of $100,000
 - Kalshi fees paid: $13.91 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 116 | 94% | 94% | -0.1% |
+| 85–100c | 135 | 95% | 94% | +0.9% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 260 resolved predictions:
+Brier score (lower = better), 293 resolved predictions:
 
-- AI: **0.1701**
-- Market: **0.1393**
+- AI: **0.1581**
+- Market: **0.1334**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 82 | 10% |
-| 20–40% | 66 | 26% |
-| 40–60% | 59 | 41% |
+| 0–20% | 105 | 8% |
+| 20–40% | 74 | 24% |
+| 40–60% | 60 | 40% |
 | 60–80% | 29 | 55% |
-| 80–100% | 24 | 83% |
+| 80–100% | 25 | 80% |
 
 Total AI predictions logged: 340
 
