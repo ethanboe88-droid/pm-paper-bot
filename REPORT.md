@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2027-01-01 20:27 UTC
+# Prediction Market Paper Bot — 2027-01-01 21:42 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$+24.57** (ROI +0.9% on $2,656 risked)
-- Settled: 136 (won 129, 95%) | Open: 15 | Cash: $99,729.93 of $100,000
-- Kalshi fees paid: $13.91 (included in all P&L above)
+- Settled: 136 (won 129, 95%) | Open: 16 | Cash: $99,710.30 of $100,000
+- Kalshi fees paid: $13.94 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -29,10 +29,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 296 resolved predictions:
+Brier score (lower = better), 299 resolved predictions:
 
-- AI: **0.1570**
-- Market: **0.1327**
+- AI: **0.1567**
+- Market: **0.1325**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -40,9 +40,9 @@ Brier score (lower = better), 296 resolved predictions:
 | AI said | Count | Actually YES |
 |---|---|---|
 | 0–20% | 107 | 7% |
-| 20–40% | 75 | 24% |
-| 40–60% | 60 | 40% |
-| 60–80% | 29 | 55% |
+| 20–40% | 76 | 24% |
+| 40–60% | 61 | 41% |
+| 60–80% | 30 | 57% |
 | 80–100% | 25 | 80% |
 
 Total AI predictions logged: 340
@@ -51,6 +51,7 @@ Total AI predictions logged: 340
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-01 | flb | Indiana Pacers (Tatum) wins | NO | 0.98 | - | 0.04 | open | - |
 | 2026-12-31 | ai | United States (Alicia) wins | NO | 0.17 | 0.41 | 0.83 | lost | -21.05 |
 | 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 85 | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-30 | ai | Will the Tennessee pro football team win at least 4 gam | NO | 0.42 | 0.47 | 0.58 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 340
 | 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Errol Zimmerman wins | NO | 0.95 | - | 0.06 | won | 0.98 |
-| 2026-12-24 | ai | Will CPI Core rise more than 0.1% in December? — Above  | YES | 0.63 | 0.80 | 0.62 | open | - |
