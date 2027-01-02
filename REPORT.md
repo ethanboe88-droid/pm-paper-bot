@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2027-01-02 01:37 UTC
+# Prediction Market Paper Bot — 2027-01-02 09:34 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,13 +19,13 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$+27.62** (ROI +1.0% on $2,695 risked)
-- Settled: 138 (won 131, 95%) | Open: 15 | Cash: $99,732.67 of $100,000
+- Realized P&L: **$+28.99** (ROI +1.1% on $2,715 risked)
+- Settled: 139 (won 132, 95%) | Open: 14 | Cash: $99,753.67 of $100,000
 - Kalshi fees paid: $14.04 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 138 | 95% | 94% | +1.0% |
+| 85–100c | 139 | 95% | 94% | +1.1% |
 
 ## Is the AI smarter than the market?
 
@@ -51,7 +51,7 @@ Total AI predictions logged: 340
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2027-01-02 | flb | Will Monique Barry win set 1 in the Oksana Selekhmeteva | NO | 0.93 | - | 0.07 | open | - |
+| 2027-01-02 | flb | Will Monique Barry win set 1 in the Oksana Selekhmeteva | NO | 0.93 | - | 0.07 | won | 1.37 |
 | 2027-01-01 | flb | Indiana Pacers (Tatum) wins | NO | 0.98 | - | 0.04 | won | 0.37 |
 | 2026-12-31 | ai | United States (Alicia) wins | NO | 0.17 | 0.41 | 0.83 | lost | -21.05 |
 | 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 85 | NO | 0.95 | - | 0.06 | open | - |
