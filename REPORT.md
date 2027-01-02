@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2027-01-01 21:42 UTC
+# Prediction Market Paper Bot — 2027-01-02 01:37 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -19,31 +19,31 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
-- Realized P&L: **$+24.57** (ROI +0.9% on $2,656 risked)
-- Settled: 136 (won 129, 95%) | Open: 16 | Cash: $99,710.30 of $100,000
-- Kalshi fees paid: $13.94 (included in all P&L above)
+- Realized P&L: **$+27.62** (ROI +1.0% on $2,695 risked)
+- Settled: 138 (won 131, 95%) | Open: 15 | Cash: $99,732.67 of $100,000
+- Kalshi fees paid: $14.04 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
-| 85–100c | 136 | 95% | 94% | +0.9% |
+| 85–100c | 138 | 95% | 94% | +1.0% |
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 299 resolved predictions:
+Brier score (lower = better), 303 resolved predictions:
 
-- AI: **0.1567**
-- Market: **0.1325**
+- AI: **0.1563**
+- Market: **0.1326**
 - Market is beating the AI so far
 
 ### AI calibration
 
 | AI said | Count | Actually YES |
 |---|---|---|
-| 0–20% | 107 | 7% |
+| 0–20% | 108 | 7% |
 | 20–40% | 76 | 24% |
-| 40–60% | 61 | 41% |
+| 40–60% | 63 | 40% |
 | 60–80% | 30 | 57% |
-| 80–100% | 25 | 80% |
+| 80–100% | 26 | 81% |
 
 Total AI predictions logged: 340
 
@@ -51,7 +51,8 @@ Total AI predictions logged: 340
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2027-01-01 | flb | Indiana Pacers (Tatum) wins | NO | 0.98 | - | 0.04 | open | - |
+| 2027-01-02 | flb | Will Monique Barry win set 1 in the Oksana Selekhmeteva | NO | 0.93 | - | 0.07 | open | - |
+| 2027-01-01 | flb | Indiana Pacers (Tatum) wins | NO | 0.98 | - | 0.04 | won | 0.37 |
 | 2026-12-31 | ai | United States (Alicia) wins | NO | 0.17 | 0.41 | 0.83 | lost | -21.05 |
 | 2026-12-30 | flb | The Beekeeper 2 Rotten Tomatoes score? — Above 85 | NO | 0.95 | - | 0.06 | open | - |
 | 2026-12-30 | ai | Will the Tennessee pro football team win at least 4 gam | NO | 0.42 | 0.47 | 0.58 | open | - |
@@ -70,4 +71,3 @@ Total AI predictions logged: 340
 | 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | lost | -20.57 |
 | 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
 | 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
-| 2026-12-24 | flb | Errol Zimmerman wins | NO | 0.95 | - | 0.06 | won | 0.98 |
