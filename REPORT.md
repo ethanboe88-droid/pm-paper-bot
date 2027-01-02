@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2027-01-02 16:35 UTC
+# Prediction Market Paper Bot — 2027-01-02 20:01 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -20,8 +20,8 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 ## Strategy 2: Fade the longshot (rules only, no AI)
 
 - Realized P&L: **$+28.99** (ROI +1.1% on $2,715 risked)
-- Settled: 139 (won 132, 95%) | Open: 14 | Cash: $99,753.67 of $100,000
-- Kalshi fees paid: $14.04 (included in all P&L above)
+- Settled: 139 (won 132, 95%) | Open: 15 | Cash: $99,733.93 of $100,000
+- Kalshi fees paid: $14.20 (included in all P&L above)
 
 | Entry price | Trades | Win rate | Breakeven (incl. fees) | ROI |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Total AI predictions logged: 340
 
 | Date | Strat | Market | Side | Price | AI | Mkt | Status | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | flb | Will Ryan Joyce win the Ross Smith vs Ryan Joyce darts  | NO | 0.89 | - | 0.12 | open | - |
 | 2027-01-02 | flb | Will Monique Barry win set 1 in the Oksana Selekhmeteva | NO | 0.93 | - | 0.07 | won | 1.37 |
 | 2027-01-01 | flb | Indiana Pacers (Tatum) wins | NO | 0.98 | - | 0.04 | won | 0.37 |
 | 2026-12-31 | ai | United States (Alicia) wins | NO | 0.17 | 0.41 | 0.83 | lost | -21.05 |
@@ -70,4 +71,3 @@ Total AI predictions logged: 340
 | 2026-12-28 | flb | Will Frank Ocean release a new song 2026? | NO | 0.95 | - | 0.07 | won | 0.98 |
 | 2026-12-27 | ai | Will Martin Schindler win the Martin Schindler vs Krzys | NO | 0.45 | 0.45 | 0.56 | lost | -20.57 |
 | 2026-12-25 | flb | Philadelphia wins | NO | 0.91 | - | 0.10 | open | - |
-| 2026-12-24 | flb | Miami wins | NO | 0.90 | - | 0.10 | open | - |
