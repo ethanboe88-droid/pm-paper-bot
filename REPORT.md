@@ -1,4 +1,4 @@
-# Prediction Market Paper Bot — 2027-01-02 09:34 UTC
+# Prediction Market Paper Bot — 2027-01-02 16:35 UTC
 
 Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in a price bucket = edge in that bucket.
 
@@ -29,10 +29,10 @@ Fake money. Each strategy has its own fake bankroll. Win rate above breakeven in
 
 ## Is the AI smarter than the market?
 
-Brier score (lower = better), 303 resolved predictions:
+Brier score (lower = better), 304 resolved predictions:
 
-- AI: **0.1563**
-- Market: **0.1326**
+- AI: **0.1565**
+- Market: **0.1328**
 - Market is beating the AI so far
 
 ### AI calibration
@@ -41,7 +41,7 @@ Brier score (lower = better), 303 resolved predictions:
 |---|---|---|
 | 0–20% | 108 | 7% |
 | 20–40% | 76 | 24% |
-| 40–60% | 63 | 40% |
+| 40–60% | 64 | 41% |
 | 60–80% | 30 | 57% |
 | 80–100% | 26 | 81% |
 
